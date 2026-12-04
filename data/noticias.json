@@ -1,57 +1,5 @@
 [
   {
-    "id": "n-30ccbd580a96",
-    "titulo_original": "El gobierno canadiense afirma que sufrió un ciberataque con ayuda de la IA",
-    "titulo": "Canadá detecta ciberataque asistido por IA y restablece portal de licencias de armas",
-    "resumen": "El gobierno canadiense informó haber detectado actividad no autorizada en sus redes, presuntamente con ayuda de inteligencia artificial. Se tomaron medidas temporales, como la desconexión de páginas y servicios, y el portal de licencias de exportación de armas fue restaurado tras aplicar parches de seguridad.",
-    "contenido": "El gobierno de Canadá comunicó el lunes 30 de noviembre de 2026 la detección de \"actividad no autorizada\" en sus redes, la cual se sospecha fue realizada con la ayuda de inteligencia artificial. Según la oficina de la dirección de información del gobierno, en las últimas semanas se identificó que actores maliciosos empleaban herramientas asistidas por IA, lo que representa una amenaza cibernética.\n\nPara mitigar el incidente, las autoridades indicaron que podrían poner temporalmente fuera de línea determinadas páginas web y algunos servicios al público mientras se aplican los parches de seguridad necesarios. La entidad responsable afirmó estar \"investigando activamente la situación\" pero no proporcionó detalles sobre los sitios federales afectados.\n\nEn una declaración publicada en la red social X, la ministra de Asuntos Exteriores, Anita Anand, señaló que se había detectado una \"brecha de ciberseguridad\" que impactó el portal de control de licencias de exportación de armas gestionado por su cartera. Los servicios del portal fueron interrumpidos temporalmente durante la implementación de medidas de protección y se realizaron pruebas para permitir su restauración segura.\n\nAnand añadió que los servicios fueron \"totalmente restablecidos\" el sábado y manifestó que se toma el ciberincidente muy en serio, reconociendo la preocupación de las personas afectadas.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67540471_6.jpg",
-    "fecha": "2026-12-01",
-    "seccion": "mundo",
-    "region": "Canadá",
-    "medio": "DW Español",
-    "url_origen": "https://www.dw.com/es/el-gobierno-canadiense-afirma-que-sufrió-un-ciberataque-con-ayuda-de-la-ia/a-80102724?maca=spa-rss-sp-all-1122-xml-mrss"
-  },
-  {
-    "id": "n-645e3d0df64c",
-    "titulo_original": "Esquiar en un entorno de lujo: la hija del dictador Kim Jong-Un pone de manifiesto la desigualdad económica en Corea del Norte",
-    "titulo": "Kim Ju Ae esquiaba en lujo suizo mientras Corea del Norte enfrenta sanciones",
-    "resumen": "La hija del dictador norcoreano, Kim Ju Ae, apareció esquiando con equipo suizo de alta gama en el monte Phothae, lo que evidencia los privilegios de la familia gobernante. El Departamento de Estado de EE. UU. y la ONU prohíben la exportación de esos artículos de lujo a Corea del Norte, pero la élite sigue accediendo a ellos mediante redes de suministro internacionales.",
-    "contenido": "Kim Ju Ae, adolescente y presunta heredera de Kim Jong Un, descendió por las pistas de una estación de esquí en el monte Phothae mientras su padre la observaba desde un sofá sobre la nieve. La joven llevaba un traje de esquí blanco y utilizó equipos con un emblema suizo, además de un reloj que parecía de la marca Cartier. AFP identificó al menos cuatro productos similares a los de Stockli, fabricante suizo de equipos de alta gama, cuyo precio conjunto asciende a aproximadamente 3.500 dólares, cifra que equivale a casi tres veces el ingreso nacional anual per cápita de Corea del Norte según estimaciones del banco central de Seúl.\n\nEl Departamento de Estado de EE. UU., citado por AFP, señaló que los equipos deportivos recreativos forman parte de la categoría de artículos de lujo cuya exportación a Corea del Norte está prohibida por las sanciones de la ONU. Stockli declaró que no podía verificar la autenticidad de los productos mostrados y que no mantiene relaciones comerciales con el país.\n\nAnalistas como Soo Kim, exanalista de la CIA, describen el uso de marcas exclusivas como un mensaje político que proyecta una dinastía moderna y rica. Según Jeong Hyung‑gon del Instituto Coreano de Política Económica Internacional, las sanciones pueden elevar el coste de los bienes de lujo, pero la élite norcoreana sigue accediendo a ellos gracias a su acceso privilegiado a divisas y recursos.\n\nEl caso se enmarca en un patrón de adquisición de artículos de lujo mediante redes internacionales, a pesar de las restricciones, y contrasta con la grave escasez de alimentos que afecta a gran parte de la población norcoreana.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.infobae.com%2Fresizer%2Fv2%2FHDK5VUUSEBAJRHDRDQSRCN4FHA.png%3Fauth%3Db22ca481886fae6116c00b9f0b73fc6288de6f24c86d00da1e9cdba46e643ae3%26smart%3Dtrue%26width%3D1200%26height%3D630%26quality%3D85",
-    "fecha": "2026-12-01",
-    "seccion": "mundo",
-    "region": "Corea del Norte",
-    "medio": "Infobae América",
-    "url_origen": "https://www.infobae.com/america/mundo/2026/12/01/esquiar-en-un-entorno-de-lujo-la-hija-del-dictador-kim-jong-un-pone-de-manifiesto-la-desigualdad-economica-en-corea-del-norte/"
-  },
-  {
-    "id": "n-52f04ca408fd",
-    "titulo_original": "Impuesto predial: valor catastral vs. comercial",
-    "titulo": "FMI advierte contra usar valor comercial para el impuesto predial en México",
-    "resumen": "México recauda solo 0.25 % del PIB por impuesto predial, muy por debajo del promedio de la OCDE (0.95 %). El FMI recomienda modernizar los catastros y los sistemas de cobro en lugar de sustituir el valor catastral por el comercial. La propuesta del POZMVM de cambiar la base de cálculo genera riesgos de volatilidad y mayor carga tributaria.",
-    "contenido": "Para elevar la baja recaudación del impuesto predial en México, el FMI sugiere rechazar el uso del valor comercial —por su volatilidad y potencial distorsión— y optar por modernizar los catastros y su cobro. México recauda 0.25 % del PIB por este impuesto, cifra que contrasta con el promedio de 0.95 % del PIB que registran los países de la OCDE en impuestos recurrentes sobre bienes inmuebles.\n\nEn el Programa de Ordenación de la Zona Metropolitana del Valle de México (POZMVM) se propone sustituir el valor catastral por el comercial para calcular el predial. El FMI, en su última Consulta del Artículo IV, analiza el tema en tres dimensiones: fiscal (incrementar ingresos municipales), administrativa (modernizar catastros y sistemas de cobro) y económica (aprovechar una fuente estable y menos distorsionante). El organismo no recomienda la propuesta del POZMVM; en cambio, aconseja actualizar los catastros para reflejar mejor el valor de los inmuebles, mejorar los métodos de valuación y fortalecer la administración, valoración y cobro.\n\nCobrar el predial sobre el valor comercial puede generar un aumento considerable de la carga tributaria, volatilidad fiscal, subjetividad en los avalúos y mayor morosidad. Además, la plusvalía inmobiliaria podría traducirse en una mayor obligación fiscal sin que el propietario aumente su capacidad de pago. Por ello, el FMI sugiere eficientar la captación del predial mediante mejoras catastrales, metodologías de valoración, facturación, cobranza y la eliminación de evasión y corrupción, en lugar de cambiar la base de cálculo.\n\nEl autor, economista egresado del ITAM y columnista de El Economista, se opone a la propuesta del POZMVM y llama a fortalecer integralmente el impuesto predial.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.eleconomista.com.mx%2Ffiles%2Fimage_1200_600%2Ffiles%2Ffp%2Fuploads%2F2025%2F05%2F14%2F682565d0c4a4d.r_d.271-205-0.png",
-    "fecha": "2026-12-01",
-    "seccion": "mexico",
-    "region": "México",
-    "medio": "El Economista",
-    "url_origen": "https://www.eleconomista.com.mx/opinion/impuesto-predial-valor-catastral-vs-comercial-20261201-846678.html"
-  },
-  {
-    "id": "n-9860f193bf6d",
-    "titulo_original": "Fabiola Lozano se divorció de Luis de Llano tras el caso Sasha Sokol",
-    "titulo": "Divorcio de Luis de Llano y Fabiola Lozano ligado al conflicto con Sasha Sokol",
-    "resumen": "Luis de Llano confirmó que su cuarto matrimonio terminó a causa del litigio con Sasha Sokol y el \"linchamiento mediático\" que, según él, no pudo enfrentar. La entrevista con Pati Chapoy reveló detalles del proceso judicial y la situación familiar del productor.",
-    "contenido": "En una entrevista concedida a Pati Chapoy para el programa Ventaneando, grabada el 27 de noviembre y emitida en fragmentos el 30 de noviembre, Luis de Llano explicó que su cuarto matrimonio llegó a su fin como consecuencia del conflicto legal con la cantante Sasha Sokol y del \"linchamiento mediático\" que, según él, no pudo combatir. De Llano señaló que comprende la lucha del movimiento de mujeres en México y afirmó: \"Lo tengo tan entendido que hasta le respeto porque logró que se cambiara determinados términos de lo que era la prescriptibilidad\".\n\nEl productor describió la presión mediática diciendo: \"Uf, todo por un linchamiento mediático que llegó y que de alguna forma yo no podía combatir, porque tú sabes que es la primera entrevista que estoy dando yo en cinco años\". Además, manifestó su deseo de conversar directamente con Sokol: \"Ojalá de alguna forma un día nos sentemos ella y yo a hablar y que me diga cuál es su sentimiento, el porqué realmente tiene esta necesidad de alguna forma de tener estas publicaciones constantes\".\n\nDe Llano culpó a su asesoría legal por no notificarle fechas clave del proceso, asegurando que nunca fue informado de comparecencias obligatorias en junio y agosto: \"El problema más grave es que mi asesoría legal, pues no pudo. No voy a acusarlos de nada en este momento, pero también se puso del otro lado\".\n\nEl abogado Víctor Juárez, quien acompañó al productor, describió el impacto del caso en la familia, señalando que el bullying escolar de los hijos fue \"horroroso\" y que el conflicto provocó el quiebre matrimonial: \"El señor finalmente terminó su cuarto matrimonio\". Según Juárez, la expareja de De Llano, Fabiola Lozano, mantiene una relación cordial y vive un piso abajo del mismo inmueble.\n\nEl litigio civil iniciado por Sasha Sokol el 18 de julio de 2022 sigue en fase de amparo ante la Suprema Corte, mientras De Llano se niega a repetir la disculpa pública ordenada y asegura no contar con recursos para pagar la indemnización exigida.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.infobae.com%2Fresizer%2Fv2%2F4TBVQB6UO5GMZI3DR3RYMEV7WM.jpg%3Fauth%3Dbb78b36eab676f01987a9b5a5e43bab6da510f11893b08baf72cb51241e7a9ae%26smart%3Dtrue%26width%3D1200%26height%3D630%26quality%3D85",
-    "fecha": "2026-12-01",
-    "seccion": "mexico",
-    "region": "México",
-    "medio": "Infobae México",
-    "url_origen": "https://www.infobae.com/mexico/2026/12/01/fabiola-lozano-se-divorcio-de-luis-de-llano-tras-el-caso-sasha-sokol/"
-  },
-  {
     "id": "n-ff4c66a7a23a",
     "titulo_original": "Una charla con un desconocido puede mejorar el ánimo",
     "titulo": "Conversar con desconocidos puede mejorar el ánimo, según Mel Robbins y Nick Epley",
@@ -1948,5 +1896,57 @@
     "region": "Bolivia",
     "medio": "Infobae América",
     "url_origen": "https://www.infobae.com/america/america-latina/2026/12/04/quinto-dia-de-paro-en-bolivia-choferes-se-reunen-con-el-gobierno-tras-una-nueva-baja-en-el-precio-del-diesel/"
+  },
+  {
+    "id": "n-b4a0850ab03f",
+    "titulo_original": "Majo Aguilar dará concierto gratis en el Zócalo CDMX por el Festival Luces de Invierno 2026",
+    "titulo": "Majo Aguilar abre con concierto gratuito el Festival Luces de Invierno en el Zócalo",
+    "resumen": "Majo Aguilar se presentará el domingo 13 de diciembre a las 19:30 en el Zócalo de la Ciudad de México, inaugurando el Festival Luces de Invierno 2026. El concierto será de acceso libre y forma parte de una programación que se extenderá hasta el 6 de enero con música, artesanías, gastronomía y decoración navideña.",
+    "contenido": "Majo Aguilar abrirá el Festival Luces de Invierno con un concierto gratuito el domingo 13 de diciembre a las 19:30 horas en el Zócalo de la Ciudad de México. La presentación se realizará después de la función especial \"Sinfonía sin fin\", un documental de Canal Once cuya proyección iniciará a las 18:00 horas, según el programa de la Secretaría de Cultura.\n\nEl festival comprende 25 días de actividades que se prolongarán hasta el 6 de enero. La programación incluye géneros como rock, jazz, cumbia, pop, son cubano, salsa, danzón, bolero, ranchera y mariachi, con la participación de 70 agrupaciones y artistas y la presencia de invitados de Cuba, Colombia, Chile y España. Entre los nombres anunciados están Raymix, Los Cojolites, Los Panchos, Jot Dog, el Ballet Folclórico de México de Amalia Hernández, La Castañeda, el Mariachi Vargas de Tecalitlán, Eli Guerra y la Orquesta Faílde de Cuba.\n\nEntre las instalaciones navideñas destacan tres piñatas monumentales de 12 metros, tres árboles formados con 7,500 nochebuenas cultivadas en la ciudad y un nacimiento monumental que incorporará una figura del arcángel San Gabriel con alas móviles. El Zócalo contará con 2,500 metros cuadrados de alumbrado, conjuntos monumentales iluminados y mosaicos.\n\nEl Zócalo también albergará la feria \"Artesanos en el Corazón\", con 289 artesanos de 20 entidades del país y creadores locales, además de puestos de comida, venta de artesanías, nochebuenas y una librería del Fondo de Cultura Económica. El Gobierno capitalino estima que la ciudad recibirá más de 1,500,000 visitantes entre el 21 de diciembre y el 6 de enero, generando una derrama económica de 53,000,000,000 pesos.\n\nFuera del Zócalo, el programa se extenderá a las 27 Utopías de la Ciudad de México, donde se ofrecerán pastorelas, paseos nevados, nacimientos monumentales, villas navideñas, circo, música, danza y ensambles corales.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.infobae.com%2Fresizer%2Fv2%2FMO3RW4QXX5FTLBP5WZSFFFS6WA.jpg%3Fauth%3D22a99d2cf13e4ff192c659080fde57e25cd7078db40314473a2dcad87094bb8c%26smart%3Dtrue%26width%3D1200%26height%3D630%26quality%3D85",
+    "fecha": "2026-12-04",
+    "seccion": "mexico",
+    "region": "México",
+    "medio": "Infobae México",
+    "url_origen": "https://www.infobae.com/mexico/2026/12/04/majo-aguilar-dara-concierto-gratis-en-el-zocalo-cdmx-por-el-festival-luces-de-invierno-2026/"
+  },
+  {
+    "id": "n-a30965a57443",
+    "titulo_original": "Chevrolet Joy EV 2027, el Chevy vuelve como un hatchback eléctrico para Latinoamérica ¿Y México?",
+    "titulo": "Chevrolet Joy EV 2027: nuevo hatchback eléctrico fabricado en Brasil para Latinoamérica",
+    "resumen": "General Motors presentó el Chevrolet Joy EV 2027, un hatchback compacto 100 % eléctrico que se producirá en Brasil y se distribuirá en varios mercados latinoamericanos en 2027. En México aún no hay confirmación oficial de su lanzamiento, aunque la marca ya registró el nombre.",
+    "contenido": "General Motors presentó en el evento GM Next, realizado en São Paulo, Brasil, el nuevo Chevrolet Joy EV 2027, un hatchback compacto 100 % eléctrico.\n\nEl vehículo será fabricado en Brasil, en la planta PACE de Ceará, y está previsto que llegue a varios mercados de Latinoamérica durante 2027.\n\nEl nombre recuerda al Chevy de tres puertas que se comercializó en México en 1994, pero el nuevo modelo tiene una historia distinta; se basa en el Wuling Bingo S, desarrollado junto a SAIC y Wuling, y toma inspiración de un anterior Chevrolet Joy para América Latina derivado del primer Onix, que nunca llegó a México.\n\nEl Joy EV es un hatchback de cinco plazas con diseño moderno, pensado para el segmento compacto que concentra el 40 % de las ventas de vehículos eléctricos en Sudamérica, compitiendo con el Geely EX2 y el BYD Dolphin Mini.\n\nAunque Chevrolet no ha publicado especificaciones definitivas, la familia Wuling Bingo S indica configuraciones de alrededor de 75 kW (aprox. 102 CV o 101 HP), baterías LFP de 31.9 a 41.9 kWh y una autonomía de 330 a 430 km según el ciclo de homologación.\n\nEn México, GM registró la marca \"Chevrolet Joy\" pero no ha confirmado su lanzamiento. De llegar, se desconoce si será importado directamente desde Brasil o desde China, marcando el regreso de un nombre que antes identificó al Joy de tres puertas y al Chevy Swing de cinco puertas, y que se reutilizó en una edición especial en 2012.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.eleconomista.com.mx%2Ffiles%2Fimage_1200_600%2Fuploads%2F2026%2F12%2F04%2F6b130d0f819c2.jpeg",
+    "fecha": "2026-12-04",
+    "seccion": "mexico",
+    "region": "México",
+    "medio": "El Economista",
+    "url_origen": "https://www.eleconomista.com.mx/autos/chevrolet-joy-ev-2027-chevy-vuelve-hatchback-electrico-latinoamerica-mexico-20261204-847377.html"
+  },
+  {
+    "id": "n-8246e12de436",
+    "titulo_original": "Imágenes de la consternación e incertidumbre de cubanos ante el vuelo de una avioneta desconocida sobre La Habana",
+    "titulo": "Avioneta sobrevuela La Habana y reparte panfletos a favor de la libertad",
+    "resumen": "Una avioneta sobrevoló zonas céntricas de La Habana el viernes 4 de diciembre, a baja altura y durante varios minutos, arrojando panfletos que pedían libertad de expresión, elecciones libres e independencia del pueblo cubano. El presidente Miguel Díaz‑Canel calificó el hecho como una violación del espacio aéreo y una provocación, y señaló que aún no se ha identificado a los responsables.",
+    "contenido": "El viernes 4 de diciembre una avioneta de características no identificadas sobrevoló, a baja altura, distintas zonas céntricas de La Habana, entre ellas áreas próximas al Capitolio Nacional. El paso de la aeronave duró varios minutos y, según testimonios y videos difundidos en redes sociales, la avioneta lanzó panfletos que contenían mensajes a favor de la libertad de expresión, la celebración de elecciones libres y la independencia del pueblo cubano.\n\nLas imágenes y los videos publicados mostraron la reacción de los transeúntes, quienes expresaron consternación e incertidumbre ante la presencia inesperada del avión. El presidente de Cuba, Miguel Díaz‑Canel, denunció lo que describió como una “violación del espacio aéreo cubano” y calificó el episodio de provocación. En sus declaraciones, Díaz‑Canel señaló que las autoridades están investigando el hecho, aunque hasta el momento no se ha identificado de forma oficial a los responsables ni se ha verificado de manera independiente el contenido exacto de todos los panfletos.\n\nLas autoridades cubanas no han emitido información adicional sobre la procedencia de la aeronave ni sobre posibles medidas de seguridad que se adoptarán. Mientras tanto, la comunidad internacional y los observadores locales siguen a la espera de esclarecimientos oficiales que permitan determinar la naturaleza y el objetivo de la acción.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.infobae.com%2Fresizer%2Fv2%2FQ3P5Q6HOHVAZPERL23GKLLX22Y.jpg%3Fauth%3D2d08652e86c8021d48c0fafcf89b2074a06cda04e53d865d4c80d3ca6509a25c%26smart%3Dtrue%26width%3D1200%26height%3D630%26quality%3D85",
+    "fecha": "2026-12-04",
+    "seccion": "mundo",
+    "region": "Cuba",
+    "medio": "Infobae América",
+    "url_origen": "https://www.infobae.com/cuba/2026/12/04/imagenes-de-la-consternacion-e-incertidumbre-de-cubanos-ante-el-vuelo-de-una-avioneta-desconocida-sobre-la-habana/"
+  },
+  {
+    "id": "n-cde5cedff43e",
+    "titulo_original": "Richard Posner, el juez que quería que las leyes tuvieran sentido",
+    "titulo": "Fallece Richard Posner, influyente jurista y juez del 7.º Circuito",
+    "resumen": "Richard Posner, destacado jurista y exjuez del Tribunal de Apelaciones del Séptimo Circuito, murió el 10 de noviembre en Chicago. Fue pionero del análisis económico del derecho y dejó más de 3.000 sentencias y cerca de 40 libros.",
+    "contenido": "El pasado 10 de noviembre falleció en Chicago el jurista Richard Posner, una de las figuras más influyentes del derecho estadounidense de los últimos cincuenta años. Nacido en Nueva York en 1939 y formado en Yale y Harvard, fue profesor en la Universidad de Chicago antes de ser nombrado juez del Tribunal de Apelaciones del Séptimo Circuito por Ronald Reagan en 1981, cargo que mantuvo hasta 2017, presidió el tribunal entre 1993 y 2000 y firmó más de 3.000 sentencias.\n\nSu obra más conocida, *Economic Analysis of Law* (1973), introdujo la idea de evaluar normas jurídicas por los incentivos y consecuencias que generan, planteando preguntas sobre costos y conductas inducidas por la ley. Desde entonces, la teoría jurídica ha tenido que dialogar con sus planteamientos. Además de sus escritos, Posner publicó cerca de 40 libros, siempre con un estilo directo y a veces humorístico, y se describía a sí mismo como \"pragmático\", buscando primero una solución sensata antes de consultar precedentes.\n\nAunque era percibido como conservador, en 2014 anuló prohibiciones al matrimonio homosexual en Indiana y Wisconsin y votó contra restricciones al aborto, apoyando la protección antidiscriminatoria para trabajadores homosexuales. Criticó la politización del Tribunal Supremo y, pese a su relevancia, nunca llegó a formar parte de él, según *The Economist*.\n\nPosner también fue activo en la academia, organizando el Rational Models Seminar en Chicago y manteniendo correspondencia rápida con colegas, como evidencia una carta con tres páginas de comentarios enviada en pocos días. Sus críticos señalaron el riesgo de que la eficiencia desplazara a la justicia, y él mismo revisó su enfoque hacia un pragmatismo más escéptico en los últimos años.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.elpais.com%2Fresizer%2Fv2%2FGI4XEDRBIRN4NPV6LQRTSTAEKE.jpg%3Fauth%3D82c5085872d8922afa328846f8a24c615d91ed7f81d26281bce9b0c5a7c45b78%26width%3D1200",
+    "fecha": "2026-12-04",
+    "seccion": "mundo",
+    "region": "Estados Unidos",
+    "medio": "El País",
+    "url_origen": "https://elpais.com/internacional/2026-11-25/richard-posner-el-juez-que-queria-que-las-leyes-tuvieran-sentido.html"
   }
 ]
