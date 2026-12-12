@@ -4,6 +4,8 @@
 
     var FUNCIONES = 'https://meiwuluwrdjszxeyoqtt.supabase.co/functions/v1/';
     var CLAVE_PASE = 'pulso_pase';
+    var CLAVE_SIN_ANUNCIOS = 'pulso_sin_anuncios';
+    var DIAS_SIN_ANUNCIOS = 30;
 
     // ---------- Texto seguro ----------
     function esc(t) {
@@ -28,13 +30,40 @@
         return d.toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' });
     }
 
+    // ---------- Cuentas sin anuncios ----------
+    // NetGamer marca (s = 1) el pase de las cuentas que el admin dejó sin candado.
+    // La marca se recuerda 30 días en este navegador, para que tampoco vean anuncios
+    // si abren PulsoMX directo; cada vez que entran desde NetGamer se renueva, o se
+    // borra si la cuenta ya no está en la lista (o si entra otra cuenta).
+    function datosDelPase(p) {
+        try { return JSON.parse(atob(String(p).split('.')[0].replace(/-/g, '+').replace(/_/g, '/'))) || {}; }
+        catch (e) { return {}; }
+    }
+    function recordarSinAnuncios(si) {
+        try {
+            if (si) localStorage.setItem(CLAVE_SIN_ANUNCIOS, String(Date.now() + DIAS_SIN_ANUNCIOS * 86400000));
+            else localStorage.removeItem(CLAVE_SIN_ANUNCIOS);
+        } catch (e) {}
+    }
+
     // ---------- Pase de NetGamer ----------
     // NetGamer abre PulsoMX con #pase=... ; se guarda aquí y se quita de la barra
     // de direcciones (así no queda en el historial ni se comparte por error).
     (function tomarPaseDeLaUrl() {
+        // #sinpase: NetGamer abre las noticias sin recompensa (falta completar una encuesta).
+        if (/(?:^#|&)sinpase(?:&|$)/.test(location.hash)) {
+            try { localStorage.removeItem(CLAVE_PASE); } catch (e) {}
+            recordarSinAnuncios(false);
+            try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+            return;
+        }
         var m = location.hash.match(/(?:^#|&)pase=([^&]+)/);
         if (!m) return;
-        try { localStorage.setItem(CLAVE_PASE, decodeURIComponent(m[1])); } catch (e) {}
+        try {
+            var nuevo = decodeURIComponent(m[1]);
+            recordarSinAnuncios(datosDelPase(nuevo).s === 1);
+            localStorage.setItem(CLAVE_PASE, nuevo);
+        } catch (e) {}
         try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
     })();
     function pase() {
@@ -53,6 +82,16 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ accion: accion, pase: pase(), newsId: newsId })
         }).then(function (r) { return r.json(); });
+    }
+
+    var sinAnuncios = (function () {
+        try { return Number(localStorage.getItem(CLAVE_SIN_ANUNCIOS)) > Date.now(); } catch (e) { return false; }
+    })();
+    // Se esconden también los espacios vacíos de los anuncios (este archivo carga antes que la página).
+    if (sinAnuncios) {
+        var estiloSinAnuncios = document.createElement('style');
+        estiloSinAnuncios.textContent = '.ad-top,.ad-sidebar,.ad-nativo{display:none!important;}';
+        document.head.appendChild(estiloSinAnuncios);
     }
 
     // ---------- Noticias ----------
@@ -104,6 +143,7 @@
             'width:' + b.ancho + 'px;height:' + b.alto + 'px;max-width:100%;');
     }
     function ponerAnuncios() {
+        if (sinAnuncios) return;
         // El banner de arriba existe en dos tamaños (728 computadora, 320 celular).
         // Solo se carga el que corresponde a la pantalla: un anuncio escondido con
         // CSS se descarga igual y cuenta impresiones que nadie ve. Mismo corte que
@@ -123,7 +163,7 @@
     // Necesita estar en la página misma (no en un marco) para poder mostrarse.
     var socialBarPuesta = false;
     function ponerSocialBar() {
-        if (socialBarPuesta || !document.body.hasAttribute('data-social-bar')) return;
+        if (sinAnuncios || socialBarPuesta || !document.body.hasAttribute('data-social-bar')) return;
         socialBarPuesta = true;
         var s = document.createElement('script');
         s.src = ADSTERRA + '14/' + SOCIAL_BAR;
@@ -228,7 +268,8 @@
     // anuncios, y así el aviso dice la causa real.
     function revisarBloqueos() {
         var vpnPromesa = pase() ? hayVpn() : Promise.resolve(false);
-        return Promise.all([vpnPromesa, hayAdblock()]).then(function (r) {
+        // Sin anuncios no importa si tiene bloqueador; la VPN sí se sigue revisando.
+        return Promise.all([vpnPromesa, sinAnuncios ? Promise.resolve(false) : hayAdblock()]).then(function (r) {
             if (r[0]) { avisoBloqueo('vpn'); return false; }
             if (r[1]) { avisoBloqueo('adblock'); return false; }
             ocultarBloqueo();
@@ -249,11 +290,94 @@
         }, function () { revisando = false; });
     }
 
+    // ---------- Candado de encuestas (mismo aviso que en NetGamer) ----------
+    // Si el usuario tiene encuestas disponibles y hoy no ha completado ninguna,
+    // las noticias no dan NetCoins. El servidor decide; aquí solo se muestra el aviso.
+    var URL_ENCUESTAS = 'https://netgamermx.com/#encuestas';
+    var CSS_CANDADO =
+        '#pulso-candado{position:fixed;inset:0;z-index:2147483646;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(2,6,23,.85);font-family:"Source Sans 3",system-ui,sans-serif;}' +
+        '#pulso-candado.activo{display:flex;}' +
+        '#pulso-candado .pc-tarjeta{position:relative;width:100%;max-width:460px;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(180deg,#1e293b,#0f172a);border:1px solid rgba(56,189,248,.35);border-radius:20px;padding:26px 22px 20px;box-shadow:0 25px 50px -12px rgba(0,0,0,.6);color:#cbd5e1;text-align:left;}' +
+        '#pulso-candado .pc-cerrar{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:10px;color:#94a3b8;background:transparent;border:0;cursor:pointer;font-size:16px;}' +
+        '#pulso-candado .pc-cerrar:hover{background:rgba(148,163,184,.12);color:#fff;}' +
+        '#pulso-candado .pc-icono{width:56px;height:56px;margin:0 auto 14px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:24px;color:#38bdf8;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.3);}' +
+        '#pulso-candado .pc-titulo{text-align:center;color:#fff;font-weight:900;font-size:20px;line-height:1.25;margin:0 0 8px;font-family:inherit;}' +
+        '#pulso-candado .pc-sub{text-align:center;font-size:14px;line-height:1.55;margin:0 0 16px;}' +
+        '#pulso-candado .pc-sub strong{color:#fbbf24;}' +
+        '#pulso-candado .pc-lista{list-style:none;margin:0 0 18px;padding:14px;border-radius:14px;background:rgba(15,23,42,.7);border:1px solid rgba(51,65,85,.8);display:grid;gap:10px;}' +
+        '#pulso-candado .pc-lista li{display:flex;gap:10px;font-size:13px;line-height:1.5;}' +
+        '#pulso-candado .pc-lista li i{color:#34d399;margin-top:3px;flex-shrink:0;width:14px;text-align:center;}' +
+        '#pulso-candado .pc-lista li strong{color:#e2e8f0;}' +
+        '#pulso-candado .pc-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 16px;font-weight:800;font-size:14px;cursor:pointer;border:0;background:#0284c7;color:#fff;text-decoration:none;box-shadow:0 10px 20px -8px rgba(2,132,199,.6);box-sizing:border-box;}' +
+        '#pulso-candado .pc-btn:hover{background:#0ea5e9;}' +
+        '#pulso-candado .pc-nota{margin:12px 0 0;text-align:center;font-size:11.5px;color:#64748b;line-height:1.5;}' +
+        '@media (max-width:640px){#pulso-candado .pc-tarjeta{padding:22px 16px 16px;}#pulso-candado .pc-titulo{font-size:18px;}#pulso-candado .pc-lista{padding:12px;}}';
+    function crearCandado() {
+        var caja = document.getElementById('pulso-candado');
+        if (caja) return caja;
+        var estilo = document.createElement('style');
+        estilo.textContent = CSS_CANDADO;
+        document.head.appendChild(estilo);
+        caja = document.createElement('div');
+        caja.id = 'pulso-candado';
+        caja.setAttribute('role', 'dialog');
+        caja.setAttribute('aria-modal', 'true');
+        caja.innerHTML =
+            '<div class="pc-tarjeta">' +
+                '<button type="button" class="pc-cerrar" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>' +
+                '<div class="pc-icono"><i class="fa-solid fa-lock"></i></div>' +
+                '<h2 class="pc-titulo">Completa una encuesta para desbloquear las noticias de hoy</h2>' +
+                '<p class="pc-sub"><span class="pc-cantidad">Ahora mismo tienes encuestas disponibles.</span> Para seguir ganando <strong>+250 NC por noticia</strong>, primero completa una de ellas en NetGamer.</p>' +
+                '<ul class="pc-lista">' +
+                    '<li><i class="fa-solid fa-circle-check"></i><span>Al completar <strong>una encuesta</strong>, las noticias con recompensa quedan desbloqueadas <strong>por el resto del día</strong> (hora del centro de México).</span></li>' +
+                    '<li><i class="fa-solid fa-circle-check"></i><span>Solo cuentan las encuestas <strong>completadas en su totalidad</strong>. Si la encuesta te descalifica, aunque recibas un premio de consolación, no se considera completada.</span></li>' +
+                    '<li><i class="fa-solid fa-circle-check"></i><span>La confirmación de la encuesta puede tardar <strong>unos minutos</strong> en reflejarse. Después vuelve a entrar a las noticias desde <strong>NetGamer</strong>.</span></li>' +
+                    '<li><i class="fa-solid fa-circle-check"></i><span>Si en algún momento no tienes encuestas disponibles, puedes leer noticias con recompensa <strong>sin ningún requisito</strong>.</span></li>' +
+                '</ul>' +
+                '<a class="pc-btn" href="' + URL_ENCUESTAS + '"><i class="fa-solid fa-clipboard-list"></i> Ver encuestas disponibles</a>' +
+                '<p class="pc-nota">El límite de 100 noticias al día y la recompensa de 250 NC por noticia no cambian.</p>' +
+            '</div>';
+        caja.querySelector('.pc-cerrar').addEventListener('click', ocultarCandado);
+        caja.addEventListener('click', function (ev) { if (ev.target === caja) ocultarCandado(); });
+        document.body.appendChild(caja);
+        return caja;
+    }
+    function mostrarCandado(total) {
+        var caja = crearCandado();
+        var n = Number(total);
+        caja.querySelector('.pc-cantidad').textContent = n > 0
+            ? (n === 1 ? 'Ahora mismo tienes 1 encuesta disponible.' : 'Ahora mismo tienes ' + n + ' encuestas disponibles.')
+            : 'Ahora mismo tienes encuestas disponibles.';
+        // Al final del body: queda por encima de anuncios flotantes.
+        document.body.appendChild(caja);
+        caja.classList.add('activo');
+        document.body.style.overflow = 'hidden';
+    }
+    function ocultarCandado() {
+        var caja = document.getElementById('pulso-candado');
+        if (caja) caja.classList.remove('activo');
+        document.body.style.overflow = '';
+    }
+    function revisarCandado() {
+        if (!pase()) return Promise.resolve(false);
+        return fetch(FUNCIONES + 'recompensar-noticia', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ accion: 'candado', pase: pase() })
+        }).then(function (r) { return r.json(); })
+          .then(function (d) {
+              if (d && d.bloqueado) { mostrarCandado(d.encuestas); return true; }
+              return false;
+          })
+          .catch(function () { return false; });
+    }
+
     window.Pulso = {
         esc: esc, soloTexto: soloTexto, urlSegura: urlSegura, idValido: idValido, fechaBonita: fechaBonita,
         pase: pase, llamarRecompensa: llamarRecompensa, cargarNoticias: cargarNoticias, imagenDe: imagenDe,
         seccionDe: seccionDe, etiquetaDe: etiquetaDe,
         ponerAnuncios: ponerAnuncios, revisarBloqueos: revisarBloqueos,
+        mostrarCandado: mostrarCandado, revisarCandado: revisarCandado,
         // Promesa: true si no hay bloqueador ni VPN (la recompensa espera esto).
         verificado: function () { return verificacion || Promise.resolve(true); }
     };
@@ -265,7 +389,12 @@
         var btn = document.getElementById('btn-reintentar');
         if (btn) btn.addEventListener('click', reintentar);
         verificacion = revisarBloqueos();
-        verificacion.then(function (ok) { if (ok) ponerSocialBar(); });
+        verificacion.then(function (ok) {
+            if (!ok) return;
+            ponerSocialBar();
+            // Después de VPN/bloqueador: ¿tiene que completar una encuesta primero?
+            revisarCandado();
+        });
         // Como el original: se vuelve a revisar cada 30 s (por si activan el bloqueador o la VPN después).
         setInterval(function () {
             var caja = document.getElementById('bloqueo-overlay');

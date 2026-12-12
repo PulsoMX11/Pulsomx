@@ -230,6 +230,7 @@
             var barra = document.getElementById('premio-barra');
             Pulso.llamarRecompensa('iniciar', newsId).then(function (r) {
                 if (r.ya_leida) { w.style.display = 'block'; premioError('ya_reclamada'); return; }
+                if (r.error === 'requiere_encuesta') { w.style.display = 'none'; Pulso.mostrarCandado(r.encuestas); return; }
                 if (!r.ok) { if (r.error === 'pase_invalido' || r.error === 'cuenta_suspendida') { w.style.display = 'block'; premioError(r.error); } return; }
 
                 var total = (r.segundos || 40) + 1, pasados = 0;
@@ -252,6 +253,9 @@
                     premioTexto('fa-circle-check', '#10b981', '¡+' + r.nc + ' NetCoins acreditadas en tu cuenta de NetGamer!');
                     document.getElementById('premio-barra').style.background = '#10b981';
                     premioCerrar(4000);
+                } else if (r.error === 'requiere_encuesta') {
+                    document.getElementById('premio').style.display = 'none';
+                    Pulso.mostrarCandado(r.encuestas);
                 } else if (r.error === 'muy_pronto' && intento < 3) {
                     premioTexto('fa-book-open', '#f5b800', MENSAJES.muy_pronto);
                     setTimeout(function () { cobrar(newsId, intento + 1); }, 4000);
