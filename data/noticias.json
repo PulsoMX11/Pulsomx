@@ -1,57 +1,5 @@
 [
   {
-    "id": "n-8a41010f85d2",
-    "titulo_original": "Ni Yalta, ni cumbre: la nada con sifón",
-    "titulo": "Reunión de Xi, Putin y Trump en Shenzhen sin acuerdos concretos",
-    "resumen": "Los presidentes de China, Rusia y Estados Unidos se encontraron en Shenzhen y firmaron una declaración de cuatro puntos. El texto no menciona a Ucrania, Oriente Próximo ni temas como la proliferación nuclear o la inteligencia artificial.",
-    "contenido": "En Shenzhen se celebró una reunión entre el presidente chino Xi Jinping, el presidente ruso Vladimir Putin y el expresidente estadounidense Donald Trump. Los tres líderes suscribieron una breve declaración dividida en cuatro puntos, que según el artículo se presentan como “de paz” en la versión china, “sobre la paz” en ruso y “hacia la paz” en inglés.\n\nLos cuatro puntos abordan la reforma de Naciones Unidas, la garantía del suministro energético, la limitación de la acción del Tribunal Penal Internacional y la referencia a la sentencia de Ronald Reagan sobre la guerra nuclear, “que no se puede ganar y jamás debería librarse”. El comunicado, sin embargo, omite cualquier mención a Ucrania, Oriente Próximo, la proliferación nuclear o el control de la inteligencia artificial.\n\nEl texto describe la reunión como una escenificación teatral del desplazamiento de poder, señalando que para China representa la culminación de su ascenso, para Rusia un intento de legitimación internacional y para Trump una forma de consolar su derrota electoral del 3 de noviembre. La ausencia de acuerdos concretos y la falta de referencias a conflictos actuales son destacadas como la principal característica de la cumbre.\n\nEn conclusión, la cumbre de Shenzhen se presenta como un mensaje de poder más que como un acuerdo de paz o desarme, con una agenda que refleja intereses divergentes de los tres protagonistas.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.elpais.com%2Fresizer%2Fv2%2FKS4FM6X5D5MKRNF4K35W3FB44Q.jpg%3Fauth%3Da05034b31a600546b7b6e31af0b8ac827671cbad3044c8feacbeaa2a64daafd1%26width%3D1200",
-    "fecha": "2026-12-04",
-    "seccion": "mundo",
-    "region": "China",
-    "medio": "El País",
-    "url_origen": "https://elpais.com/internacional/2026-11-22/ni-yalta-ni-cumbre-la-nada-con-sifon.html"
-  },
-  {
-    "id": "n-de56b515dd23",
-    "titulo_original": "Fenómeno de El Niño: América Latina puede anticipar el próximo shock y es hora de actuar en tres frentes",
-    "titulo": "El Niño en América Latina: anticipar el shock y actuar en tres frentes",
-    "resumen": "América Latina y el Caribe enfrentan un fenómeno de El Niño de gran intensidad que podría generar pérdidas equivalentes al 2 % del PIB regional en tres años, con la mitad del impacto en el primer año. La región cuenta con mejores sistemas de alerta y experiencias como la de Jamaica, pero es necesario avanzar en datos, financiamiento y coordinación regional. Se proponen tres frentes de acción: transformar la información climática en decisiones económicas, diseñar una estrategia integral de financiamiento y fortalecer la preparación a escala regional.",
-    "contenido": "América Latina y el Caribe están en primera línea ante un fenómeno de El Niño de gran intensidad, cuyas consecuencias pueden incluir sequías, inundaciones, daños a la infraestructura y presiones sobre los sistemas energéticos. Las estimaciones preliminares indican pérdidas cercanas al 2 % del PIB regional durante los próximos tres años, con la mitad del impacto concentrado en el primer año.\n\nEl fenómeno es previsible, lo que brinda una ventana de oportunidad para evitar que se convierta en una crisis macroeconómica. La región está mejor preparada que hace una década: los sistemas de alerta temprana han mejorado y los ministerios de Hacienda incorporan la gestión del riesgo de desastres en la planificación fiscal. Jamaica, antes del huracán Melissa en 2025, estableció reservas fiscales, seguros catastróficos, líneas de crédito contingente y un bono catastrófico, proporcionando US$ 600 millones de liquidez inmediata, incluidos US$ 92 millones del CCRIF y US$ 150 millones del bono del Banco Mundial. Posteriormente, articuló un paquete de US$ 6 700 millones con el FMI, el Banco Mundial y bancos regionales.\n\nOtros países siguen el mismo camino: Panamá declaró una emergencia nacional en agosto, limitó el tránsito por el Canal y cuenta con líneas de crédito contingente; El Salvador dispone de US$ 100 millones en financiamiento contingente activable tras una declaración de desastre.\n\nSe plantea actuar en tres frentes: (1) traducir datos satelitales, modelos meteorológicos y IA en decisiones económicas concretas; (2) diseñar una estrategia integral de financiamiento que combine reservas fiscales, crédito contingente y seguros/bonos según la etapa del shock; y (3) fortalecer la preparación regional mediante mecanismos como el CCRIF, que permiten compartir riesgos, información y recursos entre países pequeños.\n\nEl objetivo es evitar que un fenómeno climático previsible se convierta en una crisis fiscal que revierta los avances en desarrollo.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.infobae.com%2Fresizer%2Fv2%2FFQPEDLIPTRGN7NU3VN7YGXINPE.png%3Fauth%3D602a548806b4a1cb8495c211e77e7ad3bf956b6f19ca212ee3791b5883f9dc19%26smart%3Dtrue%26width%3D1200%26height%3D630%26quality%3D85",
-    "fecha": "2026-12-04",
-    "seccion": "mundo",
-    "region": "América Latina",
-    "medio": "Infobae América",
-    "url_origen": "https://www.infobae.com/america/medio-ambiente/2026/12/05/fenomeno-de-el-nino-america-latina-puede-anticipar-el-proximo-shock-y-es-hora-de-actuar-en-tres-frentes/"
-  },
-  {
-    "id": "n-8a0311c0ad3c",
-    "titulo_original": "El gigante de los chips TSMC apuesta por Estados Unidos con 100,000 mdd en Arizona",
-    "titulo": "TSMC invierte 100 mil millones de dólares en Arizona para chips de IA",
-    "resumen": "TSMC anunció una inversión adicional de 100.000 millones de dólares en Arizona para ampliar la producción de semiconductores avanzados destinados a la inteligencia artificial. El proyecto generará 18.000 empleos directos y unos 20.000 indirectos, y añadirá una planta de empaquetado avanzado de chips. La medida se produce en medio de tensiones tecnológicas entre EE. UU. y China.",
-    "contenido": "Taiwan Semiconductor Manufacturing Company (TSMC), la mayor fabricante de chips del mundo, comunicó una inversión adicional de 100.000 millones de dólares en su complejo de Arizona, Estados Unidos, con el objetivo de ampliar la producción de semiconductores avanzados para inteligencia artificial. Antes de revelar el anuncio, el director ejecutivo CC Wei bromeó: “Quiero comunicarles a mis clientes que ya no tengo más obleas para compartir con ustedes”. También afirmó: “Sin el apoyo del gobierno, no podemos lograrlo”.\n\nSe estima que la ampliación generará 18.000 puestos de trabajo directos y alrededor de 20.000 indirectos en la región. El proyecto, iniciado en 2020, comprende cuatro plantas de fabricación; tres ya están operativas y representaron una inversión inicial de 12.000 millones de dólares, cifra que se ha elevado a más de 265.000 millones en los últimos seis años. En marzo de este año se empezó la construcción de la cuarta planta, que incluirá instalaciones para el empaquetado avanzado de chips, proceso que actualmente solo se realiza en Taiwán.\n\nDonald Trump elogió a los trabajadores estadounidenses: “Los trabajadores estadounidenses que están construyendo esta maravilla de ingenería cambiarán el mundo entero”. En el evento también participaron Lisa Su, CEO de AMD, y Tim Cook, ex‑CEO de Apple, quien señaló que la planta podrá producir más de 100 millones de chips de última generación para sus productos en 2026 y declaró: “Le dijimos a TSMC que seríamos el primer cliente de esta fábrica, y ellos acogieron esa visión con entusiasmo”. “Desde entonces, TSMC ha crecido y se ha expandido en Arizona a una velocidad realmente increíble”.\n\nEl gobierno chino advirtió contra la creación de un \"telón de acero tecnológico\" mediante controles de exportación, citando al portavoz Guo Jiakun: \"El abuso de los controles de exportación, la imposición de medidas cada vez más restrictivas a otros países y la creación de un 'telón de acero tecnológico' son medidas impopulares\". Estos comentarios se produjeron después de que Jensen Huang, CEO de Nvidia, testificara ante el Congreso de EE. UU. sobre supuestas acusaciones de contrabando de chips a China.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fcdn-3.expansion.mx%2Fdims4%2Fdefault%2Fb8a9c4d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1800x945%2B0%2B135%2Fresize%2F1200x630%21%2Fformat%2Fjpg%2Fquality%2F80%2F%3Furl%3Dhttps%253A%252F%252Fcdn-3.expansion.mx%252F63%252F2d%252F2193723e403188aa5743bf0ad203%252Ftsmc-inversion-100000-mdd-arizona-donald-trump.jpeg",
-    "fecha": "2026-12-05",
-    "seccion": "mexico",
-    "region": "Estados Unidos",
-    "medio": "Expansión",
-    "url_origen": "https://expansion.mx/tecnologia/2026/12/04/tsmc-anuncia-inversion-100000-mdd-eu-chips-ia-donald-trump"
-  },
-  {
-    "id": "n-88d5943028d4",
-    "titulo_original": "“El mundo está loco. Me gustaría contar una historia así”: Milo Manara",
-    "titulo": "Milo Manara reflexiona sobre el cómic, el erotismo y su futuro en la FIL Guadalajara",
-    "resumen": "A sus 81 años, el creador italiano Milo Manara habló en la Feria Internacional del Libro de Guadalajara sobre los orígenes milenarios del cómic, la diferencia entre erotismo y pornografía y la ventaja económica del formato. También defendió su representación del cuerpo femenino y comentó la escasez de elaboración cultural en la sociedad actual.",
-    "contenido": "Durante una conferencia de prensa en la edición 40 de la Feria Internacional del Libro (FIL) de Guadalajara, el maestro italiano del cómic Milo Manara, de 81 años, reivindicó la naturaleza milenaria de su oficio. Manara señaló que la historieta nació “haciendo trazos sobre una superficie”, una práctica que ha permanecido esencialmente sin cambios desde hace 50,000 años.\n\nEl artista recordó su trabajo con figuras como Federico Fellini, Hugo Pratt y Alejandro Jodorowsky, y mencionó sus adaptaciones recientes de obras como *El nombre de la rosa* de Umberto Eco y la *Odisea* de Homero. En la charla, también abordó la figura de Caravaggio, a quien estudió en dos volúmenes publicados entre 2015 y 2019, y explicó cómo la narrativa pictórica del barroco influyó en su visión del cómic.\n\nManara contrastó la economía del cómic con la del cine, afirmando que “para hacer una película se necesita una montaña de dinero. Para hacer una historieta se necesita un lápiz y un poco de papel”. Además, denunció la paradoja de la restricción del erotismo en medios tradicionales frente a la proliferación de contenido explícito en internet, señalando que “los jóvenes no están equipados para decodificar estas cosas”.\n\nSobre la diferencia entre erotismo y pornografía, sostuvo que “el erotismo es la elaboración cultural del sexo… la pornografía es la simple exposición del sexo”. Finalmente, defendió su representación del cuerpo femenino como una glorificación erótica, distinta de la cosificación publicitaria.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.eleconomista.com.mx%2Ffiles%2Fimage_1200_600%2Ffiles%2Ffp%2Fuploads%2F2026%2F12%2F04%2F6b1380eb8ac9d.r_d.1092-490-5859.jpeg",
-    "fecha": "2026-12-05",
-    "seccion": "mexico",
-    "region": "México",
-    "medio": "El Economista",
-    "url_origen": "https://www.eleconomista.com.mx/arteseideas/mundo-loco-me-gustaria-contar-historia-asi-milo-manara-20261204-847446.html"
-  },
-  {
     "id": "n-4a6a54929272",
     "titulo_original": "EEUU rescata a piloto de avión estrellado cerca del estrecho de Ormuz",
     "titulo": "Piloto estadounidense rescatado tras estrellarse F-16 cerca del estrecho de Ormuz",
@@ -1948,5 +1896,57 @@
     "region": "Europa",
     "medio": "Infobae América",
     "url_origen": "https://www.infobae.com/cultura/2026/12/15/mika-ninagawa-lleva-tokio-al-grand-palais-70000-fotos-de-cerezos-una-lluvia-de-cristales-y-flores-que-envejecen-ante-el-visitante/"
+  },
+  {
+    "id": "n-03b87d4bf0a0",
+    "titulo_original": "¿Trump y Xi Jinping hacen las paces? EU ofrece exportar más chips a China tras reunión en Miami",
+    "titulo": "Trump y Xi acuerdan cooperar en semiconductores y posible extensión de tregua comercial",
+    "resumen": "En Miami, los presidentes Donald Trump y Xi Jinping acordaron colaborar en el sector de los chips y discutieron la extensión de la tregua comercial que vence el 10 de enero. La agencia Xinhua destacó \"importantes consensos\" sin mencionar una prórroga concreta. La reunión incluyó una cena privada y conversaciones sobre tierras raras, agricultura y una nueva junta bilateral.",
+    "contenido": "Los presidentes de China y Estados Unidos, Xi Jinping y Donald Trump, se reunieron en Miami y acordaron cooperar en el sector de los semiconductores, según informó la agencia estatal china Xinhua. En la declaración de Xinhua se resaltó que ambos líderes alcanzaron \"importantes consensos\", aunque no se menciona una posible prórroga de la tregua comercial bilateral que expira el 10 de enero.\n\nTrump ofreció una cena privada a Xi, a quien llamó \"mi amigo\" y le dio una palmada en la espalda al llegar al complejo Doral. Durante la cena, que duró poco más de dos horas y media, los dirigentes hablaron de tierras raras, compras agrícolas, chips y de una junta recién formada para gestionar el comercio bilateral, calificando positivamente las conversaciones sobre la extensión de la tregua.\n\nEste encuentro marcó el cuarto bilateral del año, después de visitas a Pekín, la Casa Blanca y una cumbre en Shenzhen, y se espera que sea el último de 2026. La posibilidad de prorrogar el pacto comercial, que suspendió aranceles altos y controles de exportación de metales de tierras raras, quedó sobre la mesa. Trump anunció recientemente que la tregua se extenderá, sin detallar su duración, y señaló que China compraría más soja y otros productos. El representante comercial de EE. UU., Jamieson Greer, expresó confianza en una renovación, aunque anticipó extensiones más cortas.\n\nEl Congreso impulsa planes para aprobar nuevas restricciones a los chips que impedirían a empresas como Nvidia Corp. y ASML Holding NV vender equipos avanzados de IA a China, a lo que Pekín ha amenazado con represalias.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.elfinanciero.com.mx%2Fresizer%2Fv2%2F5QG4BKLRNZGVTAROBH7YGEDY74.jpeg%3Fsmart%3Dtrue%26auth%3D4bfa1f998d8a9baf7d2d025ae322d7ab525e2bf2ae6a3021ca0650f36a39ae73%26width%3D1200%26height%3D630",
+    "fecha": "2026-12-16",
+    "seccion": "mexico",
+    "region": "Estados Unidos",
+    "medio": "El Financiero",
+    "url_origen": "https://www.elfinanciero.com.mx/mundo/2026/12/15/trump-y-xi-jinping-hacen-las-paces-eu-ofrece-exportar-mas-chips-a-china-tras-reunion-en-miami/"
+  },
+  {
+    "id": "n-85785d3ca693",
+    "titulo_original": "Crudo: Pemex casi triplica a octubre la producción cuyo destino no aclara",
+    "titulo": "Pemex registra discrepancia de 118,353 bpd entre producción y ventas",
+    "resumen": "Según el Observatorio Ciudadano de la Energía, la diferencia entre lo que Pemex produce y lo que refina y vende alcanzó 118,353 barriles diarios, equivalentes a 9.8 millones de dólares al día. El experto Francisco Barnés de Castro atribuye la brecha a posibles fallas de medición o al robo de crudo, mientras que las exportaciones y el refinado también mostraron variaciones significativas.",
+    "contenido": "La diferencia entre los hidrocarburos producidos por Pemex y los que se refinan y venden pasó de 46,119 a 118,353 barriles diarios en los primeros diez meses del año, según el Observatorio Ciudadano de la Energía. Con un precio promedio de 83.19 dólares por barril, esa merma representa aproximadamente 9.8 millones de dólares diarios y equivale al 7% de la extracción, al 10% del crudo refinado y al 28% de las exportaciones.\n\nFrancisco Barnés de Castro, fundador del Observatorio y ex rector de la UNAM, explicó que la brecha podría deberse a fallas en la medición de indicadores petroleros o al robo del crudo, ya sea para destilarlo en plantas clandestinas o para enviarlo a mercados externos, como una forma de huachicol que se ha intensificado en los últimos cuatro años. Señaló también que parte de la merma podría originarse por la inclusión de agua congénita en los reportes para alcanzar la meta de 1.8 millones de barriles diarios planteada por la administración de Claudia Sheinbaum.\n\nInvestigaciones del FBI sobre venta de combustible elaborado con petróleo ingresado ilegalmente a EE. UU. y los informes del secretario de Seguridad Omar García Harfuch sobre refinerías clandestinas en Nuevo León y Veracruz respaldan la hipótesis de robo. Mientras tanto, la producción promedio de Pemex (incluyendo condensados y líquidos de gas) fue de 1.649 millones de barriles diarios, con un incremento del 1% anual pero una caída del 11% respecto a 2018. El refinado alcanzó 1.112 millones de barriles diarios, un aumento del 13% anual y del 76% respecto a 2018, usando el 56% de la capacidad instalada. Las exportaciones promediaron 418,777 barriles diarios, reduciéndose un 31% anual y un 65% desde 2018, por debajo de la meta de 487,900 barriles para 2026. Pemex y la Secretaría de Energía no comentaron los datos al cierre de la edición.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.eleconomista.com.mx%2Ffiles%2Fimage_1200_600%2Fuploads%2F2026%2F12%2F16%2F6b2230339966c.jpeg",
+    "fecha": "2026-12-16",
+    "seccion": "mexico",
+    "region": "México",
+    "medio": "El Economista",
+    "url_origen": "https://www.eleconomista.com.mx/empresas/crudo-pemex-triplica-octubre-produccion-cuyo-destino-aclara-20261216-849241.html"
+  },
+  {
+    "id": "n-0620f3882cd5",
+    "titulo_original": "Trump dice que podría establecer límites a la IA si China lo hace",
+    "titulo": "Trump afirma que EE.UU. seguirá controles de IA si China lo hace",
+    "resumen": "El presidente Donald Trump declaró que Washington adoptará medidas de control sobre la inteligencia artificial solo si China las implementa, durante la antesala de una cena con Xi Jinping al cierre de la cumbre del G20. Además, señaló que EE.UU. rechaza un régimen global de regulación, aunque está abierto a acuerdos bilaterales.",
+    "contenido": "El presidente de Estados Unidos, Donald Trump, dijo la noche del martes 15 de diciembre de 2026 que Washington podría aceptar medidas de control sobre la inteligencia artificial si China también lo hace, en la antesala de la cena con el presidente chino Xi Jinping al cierre de la cumbre del G20. Trump calificó la regularización de la IA como \"quizá el tema más importante\" de la cena, el cuarto encuentro entre ambos líderes este año. Declaró a la prensa: \"Si ellos van a tener medidas de control, nosotros lo haremos\" y añadió: \"Pero si no ponen medidas de control, nosotros no podemos hacerlo\".\n\nTrump informó a los líderes del G20 que Estados Unidos rechazaría cualquier régimen global para regular la IA, aunque podría llegar a un acuerdo con China y, posiblemente, con otros países. Varios mandatarios del G20 instaron a un enfoque colaborativo para enfrentar los peligros de la IA. La cena privada en Miami, celebrada en el club de golf de Trump en Doral, duró más de dos horas y media y no se ofrecieron declaraciones a la prensa.\n\nPosteriormente, la agencia estatal china Xinhua informó que ambos mandatarios acordaron cooperar en el sector de los semiconductores y que Trump expresó su disposición a exportar más chips a China, sin mencionar la prórroga de la tregua comercial bilateral que vence el 10 de enero.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80235338_6.jpg",
+    "fecha": "2026-12-16",
+    "seccion": "mundo",
+    "region": "Estados Unidos",
+    "medio": "DW Español",
+    "url_origen": "https://www.dw.com/es/trump-dice-que-podría-establecer-límites-a-la-ia-si-china-lo-hace/a-80235602?maca=spa-rss-sp-all-1122-xml-mrss"
+  },
+  {
+    "id": "n-1e6105bdba0a",
+    "titulo_original": "\"Mi mayor miedo es salir de casa y al volver no encontrar a mi familia\": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza",
+    "titulo": "Joven palestino‑nicaragüense atrapado en Gaza relata su día a día y su miedo a perder a su familia",
+    "resumen": "Samer Alwazir González, de 29 años, quedó atrapado en la Franja de Gaza desde el inicio del conflicto en octubre de 2023. Vive con su esposa, su hijo recién nacido y varios familiares en un edificio bombardeado varias veces, y depende de envíos de su padre y donaciones para sobrevivir. Expresa que su mayor temor es salir de su casa y volver sin encontrar a su familia.",
+    "contenido": "Samer Alwazir González, de 29 años, es hijo de padre palestino y madre nicaragüense. Nació en Gaza en 1997, vivió brevemente en Cuba y, a los 9 años, se mudó con su familia a Nicaragua, donde estudió Economía y se estableció en León. En 2022 viajó a Gaza para asistir al matrimonio de su hermano mayor y reencontrarse con su padre, a quien no veía desde hacía siete años. La visita, que debía ser temporal, se prolongó cuando el conflicto entre Israel y Hamás estalló en octubre de 2023.\n\nDesde entonces, González permanece en Gaza, donde comparte un edificio de siete pisos con su esposa, su hijo nacido el 29 de noviembre de 2024 y varios familiares, sumando diez personas en total. El edificio ha sido bombardeado cuatro veces, afectando los pisos sexto, cuarto, primero y tercero, pero él ha sobrevivido a cada ataque. Su padre está en Egipto, incapaz de regresar tras una operación médica.\n\nGonzález describe la escasez de alimentos y los altos precios: un kilo de carne cuesta entre 18 y 20 dólares, la papa alrededor de 6 dólares y la madera más de 2 dólares. La dieta se basa en pan con orégano, sopa de lentejas y queso, reservando los viernes para preparar carne con verduras. La falta de agua potable, medicinas y suplementos nutricionales afecta especialmente a los niños.\n\nSin empleo, depende del dinero que le envía su padre y de donaciones recibidas a través de sus redes sociales. Durante los primeros siete meses del conflicto estuvo incomunicado, lo que motivó su actividad en redes para dar a conocer su situación y solicitar ayuda. \"Mi mayor miedo es salir de la casa y que, cuando vuelva, no encuentre a mi familia\", afirmó.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_mundo%2Ff304%2Flive%2Fbff4fd60-f252-11f1-ab47-41c52e61b6df.jpg",
+    "fecha": "2026-12-16",
+    "seccion": "mundo",
+    "region": "Medio Oriente",
+    "medio": "BBC Mundo",
+    "url_origen": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss"
   }
 ]
