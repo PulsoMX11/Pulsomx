@@ -1,57 +1,5 @@
 [
   {
-    "id": "n-23543e6e239e",
-    "titulo_original": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-    "titulo": "Nvidia pasa de chips de videojuegos a valer $3,6 billones en 2026",
-    "resumen": "Nvidia, fundada en 1993 como fabricante de chips gráficos, se transformó en la principal proveedora de procesadores para inteligencia artificial, alcanzando una capitalización de mercado de aproximadamente $3,6 billones en noviembre de 2026. El crecimiento se aceleró tras el lanzamiento de ChatGPT en 2022 y la empresa llegó a dominar cerca del 78 % del mercado de chips de IA de alta gama en el segundo trimestre de 2026. Sin embargo, la caída reciente del precio de sus acciones está vinculada a controversias personales del CEO y a temores de una burbuja en el sector de IA.",
-    "contenido": "Nvidia es una de las empresas tecnológicas más influyentes del mundo, suministrando microchips y tecnología informática que sustentan el auge de la inteligencia artificial (IA). Fundada en 1993 por Jensen Huang y otros, su objetivo inicial era fabricar chips para gráficos 3D en computadoras personales y consolas de videojuegos.\n\nEn 1999 lanzó la primera GPU del mundo, un microchip capaz de realizar cálculos complejos que transformó los gráficos de los videojuegos. En 2006 creó un software que permitió usar esas GPU para la informática general, allanando el camino para su aplicación en los primeros sistemas de IA.\n\nA finales de noviembre de 2011 Nvidia tenía un valor de mercado de US$9.000 millones; esa cifra creció a US$100.000 millones en 2018 y a US$800.000 millones en 2021. El crecimiento se aceleró notablemente en 2022 tras el lanzamiento de ChatGPT y la demanda de centros de datos equipados con sus chips.\n\nEn 2024 superó a Apple y Microsoft, convirtiéndose en la empresa más valiosa del mundo, y en octubre del año anterior fue la primera en valer US$5 billones. A noviembre de 2026 su valor era aproximadamente US$3,6 billones, después de una fuerte caída vinculada a la controversia personal del director ejecutivo Jensen Huang.\n\nEn el segundo trimestre de 2026 Nvidia representaba alrededor del 78 % del mercado de chips de IA de gama alta, compitiendo con Broadcom, Marvell y AMD. Sus ingresos pasaron de US$6.900 millones en 2017 a un récord de US$215.900 millones en el año fiscal 2026, y sus beneficios netos aumentaron de US$1.700 millones a US$120.000 millones en el mismo período.\n\nA pesar de los temores de los inversores sobre una posible burbuja de IA y la caída de su cotización, analistas señalan que la empresa sigue siendo altamente rentable y podría seguir prosperando si la IA cumple su potencial transformador.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_mundo%2F5d2f%2Flive%2F43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
-    "fecha": "2026-12-05",
-    "seccion": "mundo",
-    "region": "Estados Unidos",
-    "medio": "BBC Mundo",
-    "url_origen": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": "n-1218b08c3af5",
-    "titulo_original": "Los trabajos que desaparecerán y los que crecerán con la IA",
-    "titulo": "El informe del WEF prevé 89 millones de empleos netos y cambios por IA 2027‑2032",
-    "resumen": "El Future of Jobs Report 2027 del Foro Económico Mundial estima que entre 2027 y 2032 se crearán 217 millones de puestos y desaparecerán 128 millones, con un saldo neto de 89 millones. La IA será el motor principal, presente en casi cuatro de cada cinco empleos y generará 19 millones de nuevos trabajos mientras elimina 18 millones. Hasta el 64 % de los trabajadores necesitará formación adicional para adaptarse a la nueva demanda de habilidades.",
-    "contenido": "El Future of Jobs Report 2027, elaborado a partir de encuestas a más de 1.500 empresas de 55 países, indica que entre 2027 y 2032 se crearán unos 217 millones de empleos y desaparecerán 128 millones, resultando en un saldo positivo de 89 millones de puestos. Las empresas consideran que el cambio tecnológico, y en particular la inteligencia artificial (IA), será el principal motor de esta transformación, y prevén que para 2032 la IA estará presente de alguna forma en casi cuatro de cada cinco puestos de trabajo.\n\nA nivel global, la IA permitirá crear unos 19 millones de empleos y hará desaparecer otros 18 millones en los próximos cinco años. Las competencias relacionadas con la IA encabezan ya las prioridades de las empresas, junto con aquellas habilidades centradas en las personas que desde hace tiempo se consideran esenciales para las organizaciones. Siete de cada diez habilidades más valoradas no son técnicas; destacan la resiliencia, el pensamiento analítico, la creatividad, la colaboración, la curiosidad y el liderazgo.\n\nLos perfiles que crecerán incluyen especialistas en IA, aprendizaje automático, ingenieros de energía solar y especialistas en ingeniería medioambiental. El mayor crecimiento absoluto se espera en trabajos presenciales y físicamente demandantes, como agricultura (12 millones), construcción (10 millones) y enfermería (8 millones). En contraste, los trabajos administrativos, cajeros, auxiliares y atención al cliente perderán puestos, al igual que desarrolladores web (‑22 %) y probadores de software (‑16 %).\n\nEl informe advierte que hasta el 64 % de los trabajadores necesitará formación adicional. Sriram Gutta, director del Centro para la Nueva Economía y la Sociedad del WEF, ha instado a gobiernos y empresas a \"ampliar el acceso a la formación\". La tecnología está transformando el mercado laboral a una velocidad \"sin precedentes\".",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79979721_6.jpg",
-    "fecha": "2026-12-05",
-    "seccion": "mundo",
-    "region": "Mundial",
-    "medio": "DW Español",
-    "url_origen": "https://www.dw.com/es/los-trabajos-que-desaparecerán-y-los-que-crecerán-con-la-ia/a-80145497?maca=spa-rss-sp-all-1122-xml-mrss"
-  },
-  {
-    "id": "n-de7cd09c3209",
-    "titulo_original": "Hallan restos humanos tras ataque de tiburón a surfista",
-    "titulo": "Hallan restos humanos tras ataque de tiburón a surfista en Nueva Gales del Sur",
-    "resumen": "Un tiburón atacó a un surfista de unos 20 años en la playa Handkerchief, en Narooma, al sur de Sídney. Durante la búsqueda se encontraron restos humanos junto a su tabla de surf y las playas de la zona fueron cerradas. El suceso constituye la quinta muerte por tiburón registrada en Australia este año.",
-    "contenido": "Las autoridades australianas confirmaron que un tiburón atacó a un surfista de aproximadamente 20 años el domingo en la playa Handkerchief, ubicada en la localidad de Narooma, a unos 400 kilómetros al sur de Sídney. El joven desapareció esa mañana, lo que motivó el inicio de una operación de búsqueda y rescate por parte de la policía del estado de Nueva Gales del Sur.\n\nDurante las labores de búsqueda, los agentes localizaron restos humanos junto a una tabla de surf, los cuales se cree pertenecen al surfista desaparecido, según informó la policía en un comunicado oficial. Ante este hallazgo, las autoridades ordenaron el cierre de las playas de la zona hasta nuevo aviso, como medida de precaución.\n\nEste incidente se suma a los numerosos ataques de tiburones registrados en Australia durante el presente año. En septiembre, un tiburón mató a un hombre que nadaba frente a una playa cercana a Perth, en Australia Occidental, representando la quinta muerte por tiburón en el país en 2024.\n\nDesde 1791, se han documentado alrededor de 1,300 incidentes con tiburones en aguas australianas, de los cuales más de 260 resultaron mortales, según una base de datos de encuentros entre estos animales y seres humanos.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.eleconomista.com.mx%2Ffiles%2Fimage_1200_600%2Fuploads%2F2025%2F09%2F06%2F68bcf297066ef.jpeg",
-    "fecha": "2026-12-05",
-    "seccion": "mexico",
-    "region": "Australia",
-    "medio": "El Economista",
-    "url_origen": "https://www.eleconomista.com.mx/internacionales/hallan-restos-humanos-ataque-tiburon-surfista-20261205-847513.html"
-  },
-  {
-    "id": "n-0931dc57c71e",
-    "titulo_original": "Cruz Azul vs Toluca EN VIVO: los Diablos revelan su alineación para buscar el pase a la gran final",
-    "titulo": "Cruz Azul vs Toluca: Seguridad reforzada en el Azteca para la semifinal",
-    "resumen": "La Secretaría de Seguridad Ciudadana de la Ciudad de México desplegará 2,026 policías y un amplio contingente de recursos para el partido entre Cruz Azul y Toluca en el Estadio Azteca, programado para el sábado 5 de diciembre a las 21:00 horas. El operativo “Estadio Seguro” incluye vehículos, motopatrullas, drones, una ambulancia y un helicóptero para vigilancia y prevención.",
-    "contenido": "La Secretaría de Seguridad Ciudadana (SSC) de la Ciudad de México anunció que, con motivo del encuentro entre Cruz Azul y Toluca, se implementará el operativo “Estadio Seguro”. El dispositivo se llevará a cabo el sábado 05 de diciembre, a partir de las 21:00 horas, en el Estadio Azteca.\n\nPara garantizar la seguridad del evento, la SSC desplegará dos mil 26 policías. De ese total, 926 efectivos de la propia SSC participarán directamente en el operativo, apoyados por 58 vehículos oficiales, 19 motopatrullas, dos grúas y dos drones. Además, estará presente una ambulancia del Escuadrón de Rescate y Urgencias Médicas (ERUM) y un helicóptero de la Dirección General de Servicios Aéreos Cóndores, que realizará sobrevuelos de prevención, disuasión y vigilancia.\n\nEl partido, que enfrenta a los Diablos de Cruz Azul contra Toluca, se jugará en la semifinal de vuelta del torneo, y la medida de seguridad busca asegurar un desarrollo ordenado y seguro para los aficionados y participantes.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.infobae.com%2Fresizer%2Fv2%2FKFRXNGANNZBVHOAMUCUGJO2WGM.JPG%3Fauth%3D17262613bea5065c78cfebd8e9fbb0fa7f916d97cb250c6452875ccf04271f51%26smart%3Dtrue%26width%3D1200%26height%3D630%26quality%3D85",
-    "fecha": "2026-12-05",
-    "seccion": "mexico",
-    "region": "México",
-    "medio": "Infobae México",
-    "url_origen": "https://www.infobae.com/mexico/deportes/2026/12/04/cruz-azul-vs-toluca-en-vivo-a-que-hora-y-donde-ver-la-semifinal-de-vuelta-del-apertura-2026/"
-  },
-  {
     "id": "n-dd7d49a1587f",
     "titulo_original": "Alemania: ¿qué implicaría un gobierno regional de ultraderecha?",
     "titulo": "AfD podría liderar gobierno regional en Sajonia-Anhalt, un hito histórico",
@@ -1948,5 +1896,57 @@
     "region": "Estados Unidos",
     "medio": "DW Español",
     "url_origen": "https://www.dw.com/es/ee-uu-atacó-otra-lancha-en-el-pacífico-y-tres-personas-sobrevivieron/a-80267235?maca=spa-rss-sp-all-1122-xml-mrss"
+  },
+  {
+    "id": "n-a6248f429463",
+    "titulo_original": "Más allá del peluche: ¿qué nos enseña la muerte de Punch sobre la desnutrición y los parásitos?",
+    "titulo": "Muerte de Punch, el macaco japonés, y su vínculo con nutrición e infecciones",
+    "resumen": "Punch, macaco japonés de 16 meses criado con alimentación artificial tras ser rechazado por su madre, falleció tras contraer balantidiosis. El caso reabre la discusión sobre cómo la nutrición temprana y la salud intestinal pueden influir en la vulnerabilidad a infecciones.",
+    "contenido": "Punch nació el 26 de julio de 2025 en el zoológico de Ichikawa, Japón. Al ser rechazado por su madre primeriza, los cuidadores lo alimentaron artificialmente y le ofrecieron un peluche de orangután para su seguridad y desarrollo emocional. En febrero de 2026, el cuidador Kousuke Kano explicó que la madre no producía leche, por lo que la cría siguió bajo alimentación artificial.\n\nLa leche materna de los macacos contiene energía, proteínas, grasas, vitaminas, minerales y sustancias bioactivas que regulan el metabolismo y el desarrollo. Estudios publicados en 2014 en Science Translational Medicine mostraron diferencias en la microbiota intestinal y en poblaciones de células inmunitarias entre macacos alimentados con leche materna y los criados con biberón, con efectos persistentes hasta seis meses después del destete.\n\nEl 9 de diciembre, Punch presentó pérdida de apetito y se diagnosticó balantidiosis, una infección parasitaria causada por Balantidium coli, cuyo reservorio principal es el cerdo. A pesar del tratamiento y la reanimación, falleció dos días después. La desnutrición y las infecciones mantienen una relación bidireccional: la falta de nutrientes debilita la barrera intestinal y la respuesta inmunitaria, mientras que las infecciones pueden empeorar el estado nutricional.\n\nAunque el debilitamiento temprano de Punch es relevante, la información disponible no permite confirmar desnutrición crónica ni establecer una causa directa entre la nutrición y la infección parasitaria que provocó su muerte.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.eleconomista.com.mx%2Ffiles%2Fimage_1200_600%2Fuploads%2F2026%2F12%2F20%2F6b2773982896a.jpeg",
+    "fecha": "2026-12-20",
+    "seccion": "mexico",
+    "region": "Japón",
+    "medio": "El Economista",
+    "url_origen": "https://www.eleconomista.com.mx/arteseideas/peluche-ensena-muerte-punch-sobre-desnutricion-parasitos-20261220-849904.html"
+  },
+  {
+    "id": "n-228c08775d64",
+    "titulo_original": "¿Qué fue del niño que dio voz a ‘Mi burrito sabanero’? No le pagaron y le prohibieron entrar a Menudo",
+    "titulo": "Ricardo Cuenci, la voz infantil de \"Mi burrito sabanero\" sin regalías y sin Menudo",
+    "resumen": "El cantante venezolano Ricardo Cuenci grabó a los 8 años el villancico que se convirtió en un clásico latino, pero nunca recibió regalías y su padre rechazó una oferta para integrarlo a Menudo. En años recientes recibió apoyo económico, el Premio Glorias Artísticas de Venezuela y gestiones para obtener sus derechos.",
+    "contenido": "Ricardo Cuenci, un niño venezolano de 8 años, dio voz a la versión de \"Mi burrito sabanero\" con La Rondallita en 1975, una interpretación que se ha mantenido como uno de los villancicos más populares de América Latina y que Billboard incluyó en 2021 entre las 100 mejores canciones navideñas de todos los tiempos. La canción, compuesta por Hugo Blanco, fue grabada después de que Cuenci cantara en los pasillos del estudio, llamando la atención de Blanco y del director del Coro Infantil Venezuela, Raúl Cabrera.\n\nA pesar del éxito, Cuenci asegura que nunca recibió regalías por su participación y que sus compañeros tampoco percibieron dinero; \"Nunca se nos pagó ni un bolívar partido por la mitad\". Además, una propuesta para que ingresara a la agrupación puertorriqueña Menudo fue rechazada por su padre, lo que el cantante recuerda como una de sus mayores decepciones.\n\nEn la adultez continuó estudios musicales y trabajó en labores agrícolas y publicidad. En diciembre de 2022, durante una entrevista con César Muñoz, reveló sus problemas económicos y se lanzó una campaña de recaudación cuyo objetivo inicial de 5 000 dólares superó los 29 000 dólares. En 2023 el Gobierno de Venezuela le otorgó el Premio Glorias Artísticas, entregado por el ministro Ernesto Villegas en diciembre de 2024, y en enero de 2025 se anunciaron gestiones para que recibiera regalías por su interpretación. \"Que cada niño en el mundo escuche esa canción y se llene de alegría; a mí me llena un montón\", expresó Cuenci, agradecido por la alegría que su voz sigue transmitiendo.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.elfinanciero.com.mx%2Fresizer%2Fv2%2FNID4B4VVZJE7DNLE6B6WIHYQ5Q.png%3Fsmart%3Dtrue%26auth%3D0d4b54a09ed5aac659d2cedde9b3a8e7abcf108e14c5209afc5f3d1fd9048660%26width%3D1200%26height%3D630",
+    "fecha": "2026-12-20",
+    "seccion": "mexico",
+    "region": "Venezuela",
+    "medio": "El Financiero",
+    "url_origen": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/que-fue-de-ricardo-cuenci-voz-del-villancico-mi-burrito-sabanero/"
+  },
+  {
+    "id": "n-df0e6a96d4c9",
+    "titulo_original": "Papa acoge con “esperanza” las treguas acordadas por Ucrania y Rusia",
+    "titulo": "El Papa acoge con esperanza las treguas entre Ucrania y Rusia",
+    "resumen": "El pontífice León XIV recibió con esperanza los ceses temporales de hostilidades acordados entre Ucrania y Rusia para Navidad y Año Nuevo, mediado por Estados Unidos. Espera que estos recesos sirvan de impulso para un alto al fuego definitivo y un diálogo que conduzca a una paz duradera.",
+    "contenido": "El papa León XIV declaró este domingo 20 de diciembre de 2026 que acoge con \"esperanza\" los anuncios de cese de hostilidades aceptados por las autoridades de la Federación Rusa y de Ucrania para las próximas fiestas navideñas y de Año Nuevo. En el ángelus dominical en la Plaza de San Pedro manifestó su deseo de que los compromisos sean respetados y que \"las armas callen de verdad\".\n\nEl pontífice expresó también su esperanza de que las poblaciones agotadas por la guerra recuperen serenidad y que los fieles puedan participar sin miedo en las celebraciones litúrgicas. Reiteró su oración para que la tregua abra la puerta a un alto al fuego definitivo y a un diálogo que conduzca a una paz justa y duradera.\n\nUcranianos y rusos han pactado tres breves períodos de tregua: del 24 al 26 de diciembre por la Navidad, del 31 de diciembre al 2 de enero por el Año Nuevo, y del 6 al 8 de enero por la Navidad ortodoxa. Estos recesos, junto con el canje de prisioneros de guerra, son algunos de los escasos resultados de la mediación estadounidense para poner fin al conflicto iniciado en febrero de 2022 con la invasión rusa de Ucrania.\n\nEl papa también comentó, en referencia a Cuba, su satisfacción por la decisión de liberar a más personas privadas de su libertad con motivo de la Santa Navidad.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80212439_6.jpg",
+    "fecha": "2026-12-20",
+    "seccion": "mundo",
+    "region": "Europa",
+    "medio": "DW Español",
+    "url_origen": "https://www.dw.com/es/papa-acoge-con-esperanza-las-treguas-acordadas-por-ucrania-y-rusia/a-80267914?maca=spa-rss-sp-all-1122-xml-mrss"
+  },
+  {
+    "id": "n-87dd0ae6461d",
+    "titulo_original": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
+    "titulo": "Crisis en la ONU: sin secretario general y sin acuerdo entre potencias",
+    "resumen": "La ONU enfrenta una profunda incertidumbre al expirar el mandato de António Guterres sin haber designado a su sucesor. La falta de consenso entre los miembros permanentes del Consejo de Seguridad ha paralizado la elección y genera frustración en las delegaciones y en la propia organización.",
+    "contenido": "Al cierre del año, la sede de la ONU en Nueva York se llena de funcionarios que intentan cerrar los últimos detalles del presupuesto antes del 1 de enero. Este año, sin embargo, la situación se complica porque faltan menos de dos semanas para que termine el mandato de António Guterres y aún no se ha nombrado a un nuevo secretario general. Una fuente diplomática anónima declaró: \"Por supuesto que la incapacidad de elegir un nuevo secretario general está impactando en nuestro trabajo. No sabemos hacia dónde vamos\".\n\nEl desconcierto se extiende a las delegaciones de los Estados miembros y a la propia ONU, donde se perciben \"muchísima preocupación, frustración, enfado, hartazgo\". La razón es la imposibilidad de los cinco miembros permanentes del Consejo de Seguridad (Estados Unidos, China, Reino Unido, Francia y Rusia) para ponerse de acuerdo en un candidato. Entre los aspirantes más avanzados estaban la costarricense Rebeca Grynspan y la emiratí Lana Nusseibeh, cuyas candidaturas se han visto bloqueadas por vetos de Estados Unidos, Rusia y Reino Unido.\n\nMientras tanto, se ha propuesto que Catherine Pollard, funcionaria guyanesa con casi cuatro décadas en la ONU, actúe como secretaria general interina durante enero y febrero, aunque sin un mandato pleno. La ONU insiste en que no hay vacío de poder, pues Guterres seguirá trabajando hasta el 31 de diciembre y luego se designará a otra persona para asumir la dirección de la institución.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.elpais.com%2Fresizer%2Fv2%2FWHHDGZ5QHRDE5BB7UG3FT5YSEA.jpg%3Fauth%3Db0c557d6af429888706573e07f9763edc5dd251c9b90e502208502de025ca764%26width%3D1200",
+    "fecha": "2026-12-20",
+    "seccion": "mundo",
+    "region": "Internacional",
+    "medio": "El País",
+    "url_origen": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html"
   }
 ]
