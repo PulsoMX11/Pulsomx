@@ -35,7 +35,7 @@
         '@keyframes ps-mas{0%{opacity:0;transform:translateY(-6px) scale(.9);}15%{opacity:1;transform:none;}75%{opacity:1;}100%{opacity:0;transform:translateY(-4px);}}' +
         '.ps-oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}' +
         '@media (min-width:640px){.ps-saldo{gap:.65rem;padding:.32rem 1rem .32rem .38rem;}.ps-ico{width:2.25rem;height:2.25rem;font-size:1rem;}.ps-num{font-size:1.05rem;}.ps-eq{font-size:.72rem;}}' +
-        '@media (max-width:380px){.ps-saldo{padding-right:.6rem;gap:.4rem;}.ps-ico{width:1.7rem;height:1.7rem;font-size:.75rem;}.ps-etq{display:none;}.ps-num{font-size:.85rem;}.ps-eq{font-size:.62rem;}}' +
+        '@media (max-width:380px){.ps-saldo{padding-right:.6rem;gap:.4rem;}.ps-ico{width:1.7rem;height:1.7rem;font-size:.75rem;}.ps-etq{font-size:.5rem;letter-spacing:.1em;}.ps-num{font-size:.85rem;}.ps-eq{font-size:.62rem;}}' +
         '@media (max-width:330px){.ps-ico{display:none;}.ps-saldo{padding-left:.6rem;}}' +
         '@media (prefers-reduced-motion:reduce){.ps-subio,.ps-mas,.ps-cargando .ps-num span,.ps-cargando .ps-eq span{animation:none;}}';
 
