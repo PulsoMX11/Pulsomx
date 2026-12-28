@@ -1,57 +1,5 @@
 [
   {
-    "id": "n-1ac1aa167765",
-    "titulo_original": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
-    "titulo": "La singularidad tecnológica: ¿estamos cerca de que las máquinas superen la inteligencia humana?",
-    "resumen": "Expertos en IA discuten la posibilidad de que las máquinas, al crear versiones cada vez más inteligentes de sí mismas, desencadenen una explosión de inteligencia que supere la capacidad humana. Algunos afirman que ya ha comenzado, mientras que otros la consideran ciencia ficción.",
-    "contenido": "La mayoría de los especialistas en inteligencia artificial coinciden en que, por ahora, la humanidad sigue siendo más inteligente que la tecnología que ha creado. Sin embargo, la capacidad de las máquinas para diseñar otras máquinas más avanzadas podría acelerar el progreso hasta un punto en que los humanos no puedan seguir el ritmo, un fenómeno conocido como \"singularidad tecnológica\".\n\nEl concepto no es nuevo: en 1958 el matemático Stanislaw Ulam ya hablaba de una singularidad en la historia humana, y en 1993 Vernor Vinge predijo el fin de la \"era humana\" al crear una inteligencia superior. Recientemente, líderes como Demis Hassabis de DeepMind y Sam Altman de OpenAI consideran que la singularidad está próxima, y Jack Clark, cofundador de Anthropic, asegura que ya comenzó hace unos meses.\n\nRay Kurzweil, futurista y divulgador, usa la metáfora de la singularidad física de los agujeros negros para describir el horizonte de sucesos que impediría prever el mundo post‑singularidad. En 1965 Irving John Good denominó \"explosión de inteligencia\" el rápido aumento de capacidad de las máquinas.\n\nEjemplos recientes incluyen el programa AlphaEvolve de DeepMind, que resolvió 67 problemas matemáticos alcanzando las mejores soluciones conocidas, según un estudio publicado en PNAS en octubre. Anthropic informó que sus modelos mejoran casi el doble de rápido que el año anterior, atribuyendo parte de esa aceleración al uso de IA para desarrollar nuevos modelos, aunque aún no pueden crear sucesores desde cero.\n\nHay voces críticas: la profesora Gina Neff califica la singularidad como \"ciencia ficción\" y la divulgadora Stephanie Hare también ha expresado dudas sobre su validez.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_mundo%2F8c9d%2Flive%2F81410a40-fa5a-11f1-8842-a7f17367fb32.jpg",
-    "fecha": "2026-12-19",
-    "seccion": "mundo",
-    "region": "Mundial",
-    "medio": "BBC Mundo",
-    "url_origen": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": "n-71a06324d04d",
-    "titulo_original": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
-    "titulo": "Reino Unido: la Corona reacciona al plan de Burnham de abolir la Cámara de los Lores",
-    "resumen": "El primer ministro Andy Burnham propuso suprimir la Cámara de los Lores y crear un Senado electo, lo que llevó a Buckingham Palace a emitir un comunicado inusual sobre la viabilidad del proyecto. La intervención pública de la Corona se interpreta como señal de preocupación por la rapidez y los detalles del plan.",
-    "contenido": "El primer ministro laborista Andy Burnham presentó una propuesta para abolir la Cámara de los Lores y sustituirla por un Senado elegido por voto popular. En un comunicado, el Palacio de Buckingham manifestó que está discutiendo con el Gobierno la \"viabilidad práctica de la propuesta\" y cómo se preservarán \"las fortalezas actuales de la Cámara alta, especialmente en lo que respecta a la experiencia y al control legislativo\". Esta declaración es inusual, ya que la Corona británica mantiene tradicionalmente una estricta neutralidad política y sus opiniones suelen expresarse en privado.\n\nEl plan de Burnham eliminaría los 25 asientos de los lores espirituales, que representan a obispos y arzobispos de la Iglesia de Inglaterra, de la que Carlos III es jefe supremo. La reforma no requeriría referéndum ni una mayoría amplia en el Parlamento; una mayoría simple en la Cámara baja sería suficiente, aunque los lores podrían retrasar la iniciativa hasta un año. El Gobierno asegura que el Palacio estaba informado desde el lunes, y Burnham ha dicho que tomará \"en serio\" las \"preocupaciones\" de la Corona, garantizando que la nueva cámara alta mantenga el poder de revisión de leyes.\n\nEncuestas de YouGov indican que el 59 % de los ciudadanos apoya el cambio, mientras que solo el 14 % prefiere mantener el sistema actual. Los liberaldemócratas acusan a Burnham de arrastrar a la Corona a una disputa, y la líder conservadora Kemi Badenoch calificó de \"altamente inusual\" que el Palacio solicite garantías públicas. El presidente de los Lores, Lord Forsyth, advirtió que un Senado electo podría buscar la última palabra en leyes polémicas, desafiando la supremacía de la Cámara de los Comunes.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.elpais.com%2Fresizer%2Fv2%2FBICLIRTFD5ATVJOYPJFQR7TN7M.jpg%3Fauth%3Dc8a5979724b1169cd581d0396a06df41700f3ce5885023395a4fcda13ee938b1%26width%3D1200",
-    "fecha": "2026-12-19",
-    "seccion": "mundo",
-    "region": "Reino Unido",
-    "medio": "El País",
-    "url_origen": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html"
-  },
-  {
-    "id": "n-671df14a2b73",
-    "titulo_original": "Con voltereta y dos jugadoras menos: América vence a Rayadas en la ida de la final de Liga MX Femenil",
-    "titulo": "América vence 4-2 a Rayadas en ida de la final de Apertura 2026",
-    "resumen": "América superó a Rayadas de Monterrey 4-2 en el partido de ida de la final del Apertura 2026 de la Liga MX Femenil, pese a quedar con dos jugadoras menos tras dos expulsiones. El equipo azulcrema remontó un 0-2 inicial, con goles de Irene Guerrero (dos), Scarlett Camberos y Montserrat Saldívar, mientras que Rayadas anotó por Diana García y Lucía García de penal.",
-    "contenido": "En la ida de la final del Apertura 2026 de la Liga MX Femenil, América venció a Rayadas de Monterrey 4-2 en el Estadio BBVA.\n\nRayadas abrió el marcador en el minuto 18 cuando Diana ‘China’ García recibió un pase de Jermaine Seoposenwe y anotó. Cinco minutos después, Lucía García convirtió de penalti tras una falta en el área, poniendo el 2-0 a favor de las locales.\n\nAmérica respondió en el minuto 44; Geyse centró y Irene Guerrero remató para descontar. Casi al final de la primera mitad, Scarlett Camberos recibió el balón fuera del área y disparó, igualando el marcador. En los primeros minutos del segundo tiempo, Guerrero anotó su segundo gol de cabeza tras otro centro de Geyse, y al final del encuentro Montserrat Saldívar marcó el cuarto tanto para sellar la victoria.\n\nEl partido se complicó para América cuando Jana Gutiérrez recibió la segunda amarilla y fue expulsada, y minutos después Karol Bernal también vio la tarjeta roja, dejando al equipo con diez jugadoras.\n\nAmérica y Monterrey terminaron la fase regular con 37 puntos; el equipo azulcrema lideró la tabla general por diferencia de goles, mientras que Monterrey ganó el duelo directo 4-3 el 2 de octubre. En semifinales, América eliminó a Toluca y Pumas, y venció a UNAM 6-2 global; Monterrey superó a Pachuca y Guadalajara, y avanzó ante el Rebaño Sagrado 2-1. Rayadas llega sin sus delanteras Aerial Chavarin (rotura de ligamento) y Alice Soto (esguince).",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.elfinanciero.com.mx%2Fresizer%2Fv2%2FSSFJGWORRZC7NIY6NFE6BOFCOM.jpeg%3Fsmart%3Dtrue%26auth%3D5af2e7857622da540ee577d985f793c1146ab49fafa1c4f880da0264ada474d4%26width%3D1200%26height%3D630",
-    "fecha": "2026-12-19",
-    "seccion": "mexico",
-    "region": "México",
-    "medio": "El Financiero",
-    "url_origen": "https://www.elfinanciero.com.mx/deportes/2026/12/18/monterrey-vs-america-en-vivo-resultado-de-la-final-de-ida-del-apertura-2026-en-liga-mx-femenil/"
-  },
-  {
-    "id": "n-98a0c1f3b0a4",
-    "titulo_original": "Cristian rechaza bicicleta que ganó en una rifa para regalarle un juguete a su hermana",
-    "titulo": "Niño de Chiapas rechaza bicicleta ganada en rifa para regalar juguete a su hermana",
-    "resumen": "Cristian Alberto López, de Taxalú, Chiapas, ganó una bicicleta en una rifa pero solicitó cambiarla por un automóvil de juguete para su hermana menor. Los organizadores accedieron y le entregaron ambos premios, permitiendo que él conserve la bicicleta y regale el juguete. El gesto generó elogios entre los asistentes y se convirtió en un ejemplo de generosidad familiar.",
-    "contenido": "Un niño de la comunidad de Taxalú, en el municipio de Las Margaritas, Chiapas, participó en una rifa en la que el número 339 resultó ganador de una bicicleta. Al ser llamado para recibir el premio, Cristian Alberto López sorprendió a los presentes al manifestar que prefería cambiar la bicicleta por otro regalo, explicando que quería regalar un automóvil de juguete a su hermana menor.\n\nLos organizadores, al escuchar la petición del menor, comprendieron su intención y decidieron que no tendría que elegir entre los dos premios. Así, le entregaron tanto la bicicleta que había ganado como el automóvil de juguete que deseaba dar a su hermana. De esta manera, Cristian pudo conservar el premio obtenido en el sorteo y, al mismo tiempo, cumplir su deseo de hacerle un obsequio a su hermana.\n\nLa actitud del niño generó reacciones positivas entre los asistentes, quienes reconocieron que su primera preocupación no fue quedarse con un premio de mayor valor, sino compartir la alegría con su hermana. La decisión de los organizadores permitió que ambos hermanos recibieran un regalo, convirtiendo una actividad recreativa en un momento especial para la familia y resaltando la importancia del cariño y la solidaridad entre hermanos.",
-    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.infobae.com%2Fresizer%2Fv2%2FQY2P5QFX2BE6XMOPTMW4JKR3TY.jpg%3Fauth%3D5dbb1a57c20ef383fc42c00509dbf100dbec7d0ad836c6c1da26ffe6e982e61b%26smart%3Dtrue%26width%3D1200%26height%3D630%26quality%3D85",
-    "fecha": "2026-12-19",
-    "seccion": "mexico",
-    "region": "México",
-    "medio": "Infobae México",
-    "url_origen": "https://www.infobae.com/mexico/2026/12/19/cristian-rechaza-bicicleta-que-gano-en-una-rifa-para-regalarle-un-juguete-a-su-hermana/"
-  },
-  {
     "id": "n-d6312c782a7a",
     "titulo_original": "Sentencian a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
     "titulo": "Condenan a siete exbomberos y funcionarios por incendios mortales de febrero 2024 en Chile",
@@ -1948,5 +1896,57 @@
     "region": "Cuba",
     "medio": "BBC Mundo",
     "url_origen": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": "n-85303975fc2e",
+    "titulo_original": "Trump asegura que Estados Unidos lanzó un ataque de precisión contra Cuba",
+    "titulo": "Trump afirma que EE.UU. realizó un ataque de precisión contra instalaciones en Cuba",
+    "resumen": "El presidente Donald Trump declaró que Estados Unidos atacó una instalación militar y un astillero naval en La Habana, calificándolo de éxito total y afirmando la destrucción de armas ofensivas. Advirtió que, de emprender Cuba una acción ofensiva, el próximo ataque sería mucho más potente. Cuba, por su parte, niega representar una amenaza para EE.UU.",
+    "contenido": "El presidente de Estados Unidos, Donald Trump, anunció el lunes que las fuerzas armadas y el Comando Sur de EE.UU. llevaron a cabo un ataque de precisión contra Cuba. Según su publicación en Truth Social, el objetivo fue una instalación militar y un astillero naval en La Habana, y afirmó que \"nuestro ataque contra Cuba fue un éxito total, y todas las armas ofensivas, que eran muchas, han sido eliminadas y destruidas\".\n\nTrump explicó que el ataque buscó eliminar el \"programa ofensivo de drones y misiles\" de Cuba. Añadió que, si el gobierno cubano emprende alguna acción ofensiva contra Estados Unidos, se lanzará \"sobre ellos un ataque mucho más potente y severo\". En la misma publicación, calificó al gobierno cubano de \"brutal dictadura\" y reiteró que \"Estados Unidos está listo, dispuesto y en condiciones de ayudar a Cuba a ser libre, feliz y próspera\".\n\nLa perspectiva de un conflicto en Cuba, sumada a la tensión con Irán, ha generado alarma entre políticos de distintos espectros tanto en Estados Unidos como en América Latina. El gobierno cubano, que lleva décadas bajo sanciones económicas de Washington, negó que represente una amenaza para EE.UU. y rechazó las acusaciones del presidente estadounidense.\n\nEl discurso de Trump continúa la retórica de su administración, que ha calificado repetidamente al gobierno cubano de inepto y corrupto, ha pedido su destitución y ha amenazado con una intervención militar en ocasiones anteriores.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.eleconomista.com.mx%2Ffiles%2Fimage_1200_600%2Fuploads%2F2026%2F12%2F24%2F6b2d79984d4a9.jpeg",
+    "fecha": "2026-12-28",
+    "seccion": "mexico",
+    "region": "Estados Unidos",
+    "medio": "El Economista",
+    "url_origen": "https://www.eleconomista.com.mx/internacionales/trump-asegura-estados-unidos-lanzo-ataque-precision-cuba-20261228-850908.html"
+  },
+  {
+    "id": "n-680962e73966",
+    "titulo_original": "Donald Trump arranca ofensiva contra Cuba: Confirma ataque de precisión a base militar de La Habana",
+    "titulo": "Donald Trump confirma ataque de precisión contra base militar en La Habana",
+    "resumen": "Donald Trump confirmó un ataque de precisión contra Cuba que, según él, destruyó una base militar y un astillero naval en La Habana. Calificó el operativo como un éxito rotundo y advirtió sobre posibles ataques más fuertes si Cuba ataca a EE. UU.",
+    "contenido": "El presidente de Estados Unidos, Donald Trump, confirmó que se llevó a cabo un ataque de precisión contra Cuba después de varios días de amenazas y de la acusación de que el país fabrica drones y misiles. Según su comunicado, el objetivo del ataque fue destruir una base militar y el astillero naval ubicados en el puerto de La Habana, donde, según Trump, el régimen cubano construía, ensamblaba y probaba diversos drones de ataque, tanto anfibios como aéreos, que podrían representar una amenaza directa para Estados Unidos.\n\nTrump describió el operativo como “un éxito rotundo” y afirmó que todas las supuestas armas encontradas fueron eliminadas y destruidas. En el mismo mensaje advirtió que, de producirse una ofensiva cubana contra Estados Unidos, “se enfrentará a un ataque más potente y contundente”. Añadió la frase “¡Estamos listos para la acción!” y señaló que Cuba no podrá continuar con la construcción y almacenamiento de armas sin represalias.\n\nEl mandatario también criticó al presidente cubano, Miguel Díaz‑Canel, diciendo que los funcionarios deberían “en lugar de gastar dinero en armas, concentrarse en ayudar a su gran pueblo que, durante 68 años, el 1 de enero de 1959, han sido torturados, encarcelados, asesinados, muertos de hambre y obligados a sufrir”. Calificó a Cuba como una “dictadura brutal” y concluyó que Estados Unidos está preparado para ayudar a Cuba a “ser alegre y exitoso”.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fwww.elfinanciero.com.mx%2Fresizer%2Fv2%2FT36A2AOLHBFADPDQKDQS2ZO234.jpg%3Fsmart%3Dtrue%26auth%3Dea581b2332455bc8dc825ae5a2da78b2960d286779f86ff7086b37091a0efd52%26width%3D1200%26height%3D630",
+    "fecha": "2026-12-28",
+    "seccion": "mexico",
+    "region": "Estados Unidos",
+    "medio": "El Financiero",
+    "url_origen": "https://www.elfinanciero.com.mx/mundo/2026/12/28/donald-trump-confirma-ataque-de-precision-contra-cuba-destruye-base-militar-de-la-habana/"
+  },
+  {
+    "id": "n-bb571afebef8",
+    "titulo_original": "Donald Trump afirma que EE.UU. lanzó un \"ataque de precisión\" contra Cuba",
+    "titulo": "Trump dice que EE.UU. realizó un ataque de precisión contra instalaciones militares en La Habana",
+    "resumen": "Trump afirmó que EE.UU. lanzó un ataque de precisión contra Cuba para destruir drones y misiles, destruyendo instalaciones militares y un astillero en La Habana. Funcionarios estadounidenses indicaron que la operación alcanzó cuatro depósitos y que no se prevén más ataques, mientras el presidente advirtió una respuesta más contundente ante cualquier acción ofensiva cubana.",
+    "contenido": "Donald Trump informó que EE.UU. lanzó un \"ataque de precisión contra Cuba para eliminar su programa ofensivo de drones y misiles\". Según sus palabras, \"Hemos destruido las instalaciones militares y el astillero naval del puerto de La Habana\". El mandatario sostuvo que esas armas formaban parte de un rearme cubano y podrían haber representado una amenaza para Estados Unidos, sus embarcaciones, rutas marítimas y aeronaves. \"Nuestro ataque contra Cuba ha sido un éxito total, y todas las armas ofensivas, que eran numerosas, han sido eliminadas y destruidas\", aseguró.\n\nLa operación comenzó el lunes a las 02:00 EST (07:00 GMT) y alcanzó cuatro depósitos, según informaron funcionarios estadounidenses a CBS News, socio de la BBC en EE.UU. Las instalaciones, ubicadas en la capital, albergaban drones submarinos y aéreos de las fuerzas armadas cubanas y fueron atacados desde posiciones fuera del espacio aéreo cubano. Dos funcionarios indicaron que la operación fue limitada y que no se prevén más ataques.\n\nTrump advirtió que Washington respondería con mayor contundencia ante cualquier acción ofensiva de La Habana: \"Si Cuba realiza cualquier movimiento ofensivo contra EE. UU., se le infligirá un ataque mucho más potente y severo. ¡Estamos preparados, con todo listo y listos para actuar!\". También criticó al gobierno cubano, calificándolo de \"dictadura brutal\" y afirmó que \"Estados Unidos está preparado, dispuesto y es capaz de ayudar a Cuba a ser libre, feliz y próspera\".\n\nEl secretario de Defensa, Pete Hegseth, detalló en redes sociales que los ataques de precisión destruyeron drones de ataque aéreos y marítimos, y que fueron dirigidos por el @SOUTHCOM y ejecutados por aviones de combate F-35 estadounidenses. Añadió que \"Cuba ha estado adquiriendo, ensamblando, almacenando y probando estos drones de ataque de manera encubierta\" y que cualquier represalia será respondida con una fuerza abrumadora.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_mundo%2F7254%2Flive%2F72f9a950-028f-11f2-8618-17d6bf156cc2.jpg",
+    "fecha": "2026-12-28",
+    "seccion": "mundo",
+    "region": "Estados Unidos",
+    "medio": "BBC Mundo",
+    "url_origen": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": "n-ad67e7278e32",
+    "titulo_original": "La esperanza se abre paso en Israel",
+    "titulo": "Netanyahu deja el cargo y Eisenkot asume la primera ministra en Israel",
+    "resumen": "Benjamin Netanyahu fue desalojado de su despacho tras 19 años al frente del Gobierno y pasará a la oposición. Gadi Eisenkot tomó la primera ministra, con cambios en el gabinete y una retórica menos exclusiva. El nuevo gobierno enfrenta la investigación de la gestión de la guerra y la situación humanitaria en Gaza.",
+    "contenido": "Benjamin Netanyahu, de 77 años, fue desalojado de su despacho de primer ministro después de haber ocupado el cargo durante 19 años en tres períodos, más que cualquier otro líder israelí, incluido David Ben‑Gurión. Continuará como jefe de la oposición y ha manifestado su intención de intentar derrocar al nuevo primer ministro, Gadi Eisenkot.\n\nEisenkot asumió la primera ministra con la sustitución del ministro de Seguridad Pública, Itamar Ben Gvir, por Yair Golan, dirigente del Partido Democrático y uno de los escasos partidarios explícitos del Estado palestino. En las nuevas directrices del gobierno desaparece el adjetivo \"exclusivo\" al referirse al derecho de autodeterminación de Israel, y Eisenkot declara que \"Israel es un Estado judío y democrático que lucha por la igualdad de derechos entre todos sus ciudadanos\".\n\nEl nuevo ejecutivo no menciona explícitamente la solución de dos Estados, pero sus medidas sugieren una posible apertura a negociaciones tras la supresión del terrorismo judío, la cancelación de colonias y la neutralización de los planes anexionistas. Se espera que se investiguen las responsabilidades por la preparación ante los ataques de Hamás y la conducción de la guerra en Gaza, así como la situación humanitaria en la Franja de Gaza.\n\nSegún los autores citados, el acuerdo de gobierno destaca más por lo que omite que por lo que declara, y la retórica agresiva de Netanyahu no ha sido reemplazada por una contraria, aunque se observan cambios sutiles en la política exterior y de seguridad.",
+    "imagen": "https://wsrv.nl/?w=900&url=https%3A%2F%2Fimagenes.elpais.com%2Fresizer%2Fv2%2FIIF5TX57BJOUFBFVIO7LBVBNTM.jpg%3Fauth%3D343fd5ef4081fa08186a63b955dc41ff2f8d0018a56572ec27ebdc614a4b7f90%26width%3D1200",
+    "fecha": "2026-12-28",
+    "seccion": "mundo",
+    "region": "Medio Oriente",
+    "medio": "El País",
+    "url_origen": "https://elpais.com/internacional/2026-12-13/la-esperanza-se-abre-paso-en-israel.html"
   }
 ]
