@@ -76,12 +76,18 @@
         } catch (e) { return null; }
         return p;
     }
+    // Avisa al saldo del encabezado (assets/saldo.js) cuando el servidor manda el saldo.
+    function avisarSaldo(d) {
+        if (!d || (typeof d.saldo !== 'number' && d.error !== 'pase_invalido')) return;
+        try { window.dispatchEvent(new CustomEvent('pulso:saldo', { detail: d })); } catch (e) {}
+    }
     function llamarRecompensa(accion, newsId) {
         return fetch(FUNCIONES + 'recompensar-noticia', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ accion: accion, pase: pase(), newsId: newsId })
-        }).then(function (r) { return r.json(); });
+        }).then(function (r) { return r.json(); })
+          .then(function (d) { avisarSaldo(d); return d; });
     }
 
     var sinAnuncios = (function () {
@@ -261,7 +267,7 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ accion: 'conexion', pase: pase() })
         }).then(function (r) { return r.json(); })
-          .then(function (d) { return d.vpn === true; })
+          .then(function (d) { avisarSaldo(d); return d.vpn === true; })
           .catch(function () { return false; });
     }
     // Primero la VPN (a quien viene de NetGamer): muchas VPN también bloquean
