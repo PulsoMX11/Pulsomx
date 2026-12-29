@@ -115,6 +115,46 @@
         return seccionDe(n) === 'mundo' ? 'Mundo' : 'México';
     }
 
+    // ---------- Noticias ya leídas ----------
+    // Una noticia leída ya no vuelve a salir en las listas (portada, laterales y relacionadas).
+    // Se guarda en este navegador; a quien viene de NetGamer, además, el servidor le pasa
+    // las que ya cobró, para que tampoco le salgan en otro celular o navegador.
+    var CLAVE_LEIDAS = 'pulso_leidas';
+    var MAX_LEIDAS = 1000;
+    function leidas() {
+        try {
+            var a = JSON.parse(localStorage.getItem(CLAVE_LEIDAS) || '[]');
+            return Array.isArray(a) ? a.filter(idValido) : [];
+        } catch (e) { return []; }
+    }
+    function guardarLeidas(ids) {
+        var a = leidas(), cambio = false;
+        ids.forEach(function (id) {
+            if (idValido(id) && a.indexOf(id) === -1) { a.push(id); cambio = true; }
+        });
+        if (!cambio) return false;
+        if (a.length > MAX_LEIDAS) a = a.slice(a.length - MAX_LEIDAS);
+        try { localStorage.setItem(CLAVE_LEIDAS, JSON.stringify(a)); } catch (e) { return false; }
+        return true;
+    }
+    function marcarLeida(id) { return guardarLeidas([id]); }
+    function sinLeidas(lista) {
+        var vistas = {};
+        leidas().forEach(function (id) { vistas[id] = true; });
+        return lista.filter(function (n) { return !vistas[n.id]; });
+    }
+    // Promesa: true si llegaron noticias cobradas que este navegador no tenía.
+    function traerLeidas() {
+        if (!pase()) return Promise.resolve(false);
+        return fetch(FUNCIONES + 'recompensar-noticia', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ accion: 'leidas', pase: pase() })
+        }).then(function (r) { return r.json(); })
+          .then(function (d) { return d && Array.isArray(d.leidas) ? guardarLeidas(d.leidas.slice().reverse()) : false; })
+          .catch(function () { return false; });
+    }
+
     // ---------- Anuncios ----------
     // Cada anuncio va en su propio marco. Adsterra necesita cookies y
     // almacenamiento para servir anuncios, y eso solo funciona con
@@ -382,6 +422,7 @@
         esc: esc, soloTexto: soloTexto, urlSegura: urlSegura, idValido: idValido, fechaBonita: fechaBonita,
         pase: pase, llamarRecompensa: llamarRecompensa, cargarNoticias: cargarNoticias, imagenDe: imagenDe,
         seccionDe: seccionDe, etiquetaDe: etiquetaDe,
+        marcarLeida: marcarLeida, sinLeidas: sinLeidas, traerLeidas: traerLeidas,
         ponerAnuncios: ponerAnuncios, revisarBloqueos: revisarBloqueos,
         mostrarCandado: mostrarCandado, revisarCandado: revisarCandado,
         // Promesa: true si no hay bloqueador ni VPN (la recompensa espera esto).

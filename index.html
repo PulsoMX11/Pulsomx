@@ -98,19 +98,35 @@
             return s === 'mexico' || s === 'mundo' ? s : 'todas';
         }
 
+        // Las noticias que el lector ya leyó no se vuelven a mostrar.
+        function pintarLateral(pendientes) {
+            document.getElementById('ahora-texto').textContent = pendientes.length ? pendientes[0].titulo
+                : (todas.length ? 'Ya leíste todas las noticias. Pronto habrá nuevas.' : 'Pronto habrá noticias nuevas.');
+            document.getElementById('lateral').innerHTML = pendientes.slice(0, 5).map(function (n) {
+                return '<a href="' + enlace(n) + '" class="item-lateral">' +
+                    '<img src="' + e(Pulso.imagenDe(n)) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' +
+                    '<div>' + etiqueta(n) + '<span class="fecha">' + e(Pulso.fechaBonita(n.fecha)) + '</span><h4>' + e(n.titulo) + '</h4></div></a>';
+            }).join('');
+        }
+
         function pintar() {
             var seccion = seccionActual();
             document.querySelectorAll('.pestanas button').forEach(function (b) {
                 b.setAttribute('aria-pressed', String(b.getAttribute('data-seccion') === seccion));
             });
-            var noticias = seccion === 'todas' ? todas : todas.filter(function (n) { return Pulso.seccionDe(n) === seccion; });
+            var pendientes = Pulso.sinLeidas(todas);
+            cuantasPendientes = pendientes.length;
+            pintarLateral(pendientes);
+            var noticias = seccion === 'todas' ? pendientes : pendientes.filter(function (n) { return Pulso.seccionDe(n) === seccion; });
             var destacada = document.getElementById('destacada');
             var cuadricula = document.getElementById('lista');
             if (!noticias.length) {
                 destacada.innerHTML = '';
-                cuadricula.innerHTML = '<p class="mensaje-vacio">' + (todas.length
-                    ? 'Todavía no hay noticias en esta sección. El robot agrega nuevas cada hora.'
-                    : 'Esperando la primera actualización automática de noticias…') + '</p>';
+                cuadricula.innerHTML = '<p class="mensaje-vacio">' + (!todas.length
+                    ? 'Esperando la primera actualización automática de noticias…'
+                    : !pendientes.length
+                        ? 'Ya leíste todas las noticias. El robot agrega nuevas cada hora.'
+                        : 'Ya no hay noticias nuevas en esta sección. El robot agrega nuevas cada hora.') + '</p>';
                 return;
             }
 
@@ -137,16 +153,18 @@
             });
         });
         window.addEventListener('hashchange', pintar);
+        // Al regresar con "atrás", o si leyó una noticia en otra pestaña, se quitan las leídas.
+        var cargadas = false, cuantasPendientes = -1;
+        var repintar = function () { if (cargadas && Pulso.sinLeidas(todas).length !== cuantasPendientes) pintar(); };
+        window.addEventListener('pageshow', function (ev) { if (ev.persisted) repintar(); });
+        window.addEventListener('storage', function (ev) { if (ev.key === 'pulso_leidas') repintar(); });
+        document.addEventListener('visibilitychange', function () { if (!document.hidden) repintar(); });
 
         Pulso.cargarNoticias().then(function (lista) {
             todas = lista.slice().reverse();
-            document.getElementById('ahora-texto').textContent = todas.length ? todas[0].titulo : 'Pronto habrá noticias nuevas.';
-            document.getElementById('lateral').innerHTML = todas.slice(0, 5).map(function (n) {
-                return '<a href="' + enlace(n) + '" class="item-lateral">' +
-                    '<img src="' + e(Pulso.imagenDe(n)) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' +
-                    '<div>' + etiqueta(n) + '<span class="fecha">' + e(Pulso.fechaBonita(n.fecha)) + '</span><h4>' + e(n.titulo) + '</h4></div></a>';
-            }).join('');
+            cargadas = true;
             pintar();
+            Pulso.traerLeidas().then(function (nuevas) { if (nuevas) repintar(); });
             // Tutorial de NetCoins: solo a quien viene de NetGamer y no está bloqueado.
             if (Pulso.pase()) Pulso.verificado().then(function (ok) {
                 if (!ok) return;

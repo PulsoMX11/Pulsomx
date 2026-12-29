@@ -179,7 +179,7 @@
                     return '<a href="noticia.html?id=' + encodeURIComponent(x.id) + '" class="' + clase + '">' +
                         '<img src="' + e(Pulso.imagenDe(x)) + '" alt="" loading="lazy" referrerpolicy="no-referrer">';
                 };
-                var otras = lista.filter(function (x) { return x.id !== n.id; }).reverse();
+                var otras = Pulso.sinLeidas(lista).filter(function (x) { return x.id !== n.id; }).reverse();
                 document.getElementById('relacionadas').innerHTML = otras.slice(0, 4).map(function (x) {
                     return tarjeta(x, 'related-card') + '<div class="cuerpo"><h4>' + e(x.titulo) + '</h4></div></a>';
                 }).join('');
@@ -189,6 +189,7 @@
 
                 document.getElementById('cargando').style.display = 'none';
                 document.getElementById('contenido').style.display = 'grid';
+                contarLectura(n.id);
 
                 // La barra de NetCoins solo arranca si no hay bloqueador ni VPN.
                 // La primera vez se muestra el tutorial y la barra arranca al terminarlo.
@@ -198,6 +199,24 @@
                     PulsoTutorial.botonAyuda(function () { PulsoTutorial.noticia(true); });
                 });
             }).catch(function () { sinNoticia('Error al cargar la noticia. Intenta de nuevo en un momento.'); });
+        }
+
+        // ---------- Noticia leída ----------
+        // Cuenta como leída tras 15 segundos a la vista (sin avisos encima). Si la barra de
+        // NetCoins está corriendo, cuenta al terminarla, para no quitarle una noticia a medio cobrar.
+        var SEGUNDOS_LEIDA = 15;
+        var barraCorriendo = false;
+        function hayAvisoEncima() {
+            var b = document.getElementById('bloqueo-overlay');
+            var c = document.getElementById('pulso-candado');
+            return (b && b.classList.contains('activo')) || (c && c.classList.contains('activo')) || !!document.querySelector('.tt-caja');
+        }
+        function contarLectura(newsId) {
+            var segundos = 0;
+            var reloj = setInterval(function () {
+                if (document.hidden || barraCorriendo || hayAvisoEncima()) return;
+                if (++segundos >= SEGUNDOS_LEIDA) { clearInterval(reloj); Pulso.marcarLeida(newsId); }
+            }, 1000);
         }
 
         // ---------- Recompensa NetGamer ----------
@@ -231,11 +250,12 @@
             var w = document.getElementById('premio');
             var barra = document.getElementById('premio-barra');
             Pulso.llamarRecompensa('iniciar', newsId).then(function (r) {
-                if (r.ya_leida) { w.style.display = 'block'; premioError('ya_reclamada'); return; }
+                if (r.ya_leida) { Pulso.marcarLeida(newsId); w.style.display = 'block'; premioError('ya_reclamada'); return; }
                 if (r.error === 'requiere_encuesta') { w.style.display = 'none'; Pulso.mostrarCandado(r.encuestas); return; }
                 if (!r.ok) { if (r.error === 'pase_invalido' || r.error === 'cuenta_suspendida') { w.style.display = 'block'; premioError(r.error); } return; }
 
                 var total = (r.segundos || 40) + 1, pasados = 0;
+                barraCorriendo = true;
                 w.style.display = 'block';
                 premioTexto('fa-book-open', '#f5b800', 'Leyendo para ganar ' + r.nc + ' NetCoins');
                 // Solo cuenta mientras la pestaña está a la vista.
@@ -249,6 +269,7 @@
         }
 
         function cobrar(newsId, intento) {
+            Pulso.marcarLeida(newsId);
             premioTexto('fa-spinner fa-spin', '#f5b800', 'Acreditando tus NetCoins…');
             Pulso.llamarRecompensa('cobrar', newsId).then(function (r) {
                 if (r.ok) {
